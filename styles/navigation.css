@@ -1,0 +1,497 @@
+/* ========================================
+   Navigation System Styles - Optimized
+   ======================================== */
+
+:root {
+  /* Navigation variables - Using consistent spacing tokens */
+  --nav-transition-default: all 0.3s ease;
+  --nav-transition-hover: all 0.2s ease-in-out;
+  --z-index-main-menu: 100;
+  
+  /* Navigation spacing using design tokens - Optimized for smaller menu */
+  --nav-gap-desktop: var(--spacing-sm);     /* 1rem - 16px */
+  --nav-gap-tablet: var(--spacing-xs);      /* 0.5rem - 8px */
+  --nav-gap-mobile: var(--spacing-xs);      /* 0.5rem - 8px */
+  --nav-item-gap: var(--spacing-xs);        /* 0.5rem - 8px */
+  
+  /* Mobile navigation variables */
+  --mobile-nav-height: 70px;
+  --mobile-nav-icon-size: 22px;
+}
+
+/* ========================================
+   Glass Header (Main Menu)
+   ======================================== */
+
+/* Main menu positioning - Enhanced for perfect centering */
+#main-menu-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: var(--z-index-main-menu);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  pointer-events: none; /* Allow clicks through container */
+}
+
+/* Glass header base styles - Optimized for smaller, responsive width */
+.glass-header {
+  position: fixed;
+  left: 50%;
+  top: 0;
+  transform: translateX(-50%);
+  width: clamp(300px, 45vw, 700px);
+  padding: var(--spacing-xs) var(--spacing-sm);
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-blur-sm);
+  -webkit-backdrop-filter: var(--glass-blur-sm);
+  border: 1px solid var(--glass-border-light);
+  border-top: none;
+  border-radius: 0 0 var(--border-radius-xl) var(--border-radius-xl);
+  z-index: var(--z-index-main-menu);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 4rem;
+  transition: var(--nav-transition-default);
+  will-change: transform;
+}
+
+/* Main menu container override - Simplified */
+#main-menu-container .glass-header {
+  position: relative;
+  left: auto;
+  transform: none;
+  margin: 0 auto;
+  pointer-events: auto;
+}
+
+/* Header container - Simplified */
+.header-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+/* ========================================
+   Navigation Links
+   ======================================== */
+
+/* Main navigation layout - Optimized */
+.main-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-areas: "left center right";
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  width: 100%;
+  gap: var(--nav-gap-desktop);
+  justify-items: center;
+}
+
+/* Navigation sections - Optimized spacing */
+.main-nav .nav-left {
+  grid-area: left;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: var(--nav-item-gap);
+  width: 100%;
+}
+
+.main-nav .nav-left li {
+  display: flex;
+  align-items: center;
+}
+
+.main-nav ul li.logo-container {
+  grid-area: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  flex-shrink: 0;
+  min-width: fit-content;
+}
+
+.main-nav .nav-right {
+  grid-area: right;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: var(--nav-item-gap);
+  width: 100%;
+}
+
+.main-nav .nav-right li {
+  display: flex;
+  align-items: center;
+}
+
+/* Navigation links - Optimized */
+.main-nav a {
+  position: relative;
+  color: var(--color-text);
+  text-decoration: none;
+  transition: var(--nav-transition-hover);
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-light);
+  line-height: var(--line-height-tight);
+  letter-spacing: var(--letter-spacing-tight);
+  padding: var(--spacing-xs) var(--spacing-sm);
+  border-radius: var(--border-radius-sm);
+}
+
+/* ========================================
+   Active States & Hover Effects
+   ======================================== */
+
+.main-nav a:hover {
+  color: var(--color-accent);
+}
+
+.main-nav a.active {
+  color: var(--color-accent);
+}
+
+.mobile-nav-item:hover {
+  color: var(--color-accent);
+}
+
+/* ========================================
+   Logo Styles
+   ======================================== */
+
+/* Logo container */
+.logo-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 1;
+  width: auto;
+  height: 100%;
+}
+
+.logo-container a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+}
+
+.logo-container a:hover {
+  opacity: 0.8;
+}
+
+/* Logo styling */
+.nav-logo,
+.logo-container img,
+.mobile-nav-logo img {
+  height: 2.5rem !important;
+  width: auto !important;
+  max-width: none !important;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+}
+
+.nav-logo:hover {
+  transform: scale(1.05);
+}
+
+/* Theme-specific logo visibility */
+body:not(.dark-theme) .dark-logo {
+  display: none !important;
+}
+
+body.dark-theme .light-logo {
+  display: none !important;
+}
+
+/* ========================================
+   Mobile Top Header Styles
+   ======================================== */
+
+/* Mobile top header - Fixed at top */
+.mobile-top-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 60px;
+  background: transparent;
+  z-index: var(--z-index-main-menu);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 0 var(--spacing-sm);
+}
+
+.mobile-header-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+
+.mobile-logo-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  padding: var(--spacing-xs);
+}
+
+.mobile-logo {
+  height: 2.5rem !important;
+  width: auto !important;
+  max-width: none !important;
+  object-fit: contain;
+  display: block;
+  flex-shrink: 0;
+}
+
+/* Theme-specific logo visibility for mobile */
+body:not(.dark-theme) .mobile-top-header .dark-logo {
+  display: none !important;
+}
+
+body.dark-theme .mobile-top-header .light-logo {
+  display: none !important;
+}
+
+/* ========================================
+   Mobile Bottom Navigation Styles
+   ======================================== */
+
+/* Mobile bottom navigation container - Optimized */
+.mobile-bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: var(--mobile-nav-height);
+  background: var(--color-bg-container);
+  backdrop-filter: var(--glass-blur-md);
+  -webkit-backdrop-filter: var(--glass-blur-md);
+  border-top: 1px solid var(--glass-border);
+  z-index: var(--z-index-main-menu);
+  pointer-events: auto;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 0 var(--spacing-sm);
+}
+
+/* Mobile navigation menu layout - Optimized distribution */
+.mobile-nav-menu {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  width: 100%;
+  max-width: 400px;
+  height: 100%;
+  gap: var(--nav-gap-mobile);
+  padding: 0 var(--spacing-xs);
+}
+
+/* Mobile navigation items - Optimized */
+.mobile-nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-xs) var(--spacing-sm);
+  min-width: 60px;
+  max-width: 80px;
+  height: 100%;
+  transition: var(--nav-transition-hover);
+  text-decoration: none;
+  color: var(--color-text-muted);
+  flex: 1;
+}
+
+.mobile-nav-item:hover {
+  color: var(--color-accent);
+}
+
+.mobile-nav-item.active {
+  color: var(--color-accent);
+}
+
+/* Mobile navigation icons - Optimized */
+.mobile-nav-icon {
+  font-size: var(--mobile-nav-icon-size);
+  margin-bottom: var(--spacing-xxs);
+  line-height: 1;
+}
+
+/* Mobile navigation labels - Optimized */
+.mobile-nav-label {
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-medium);
+  text-align: center;
+  line-height: 1;
+  letter-spacing: var(--letter-spacing-wide);
+}
+
+/* Mobile navigation home item (replaces logo) */
+.mobile-nav-home {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-xs) var(--spacing-sm);
+  min-width: 60px;
+  max-width: 80px;
+  height: 100%;
+  transition: var(--nav-transition-hover);
+  text-decoration: none;
+  color: var(--color-text-muted);
+  flex: 1;
+}
+
+/* ========================================
+   Responsive Design
+   ======================================== */
+
+/* Large Desktop (1200px and above) - Ensure proper scaling */
+@media (min-width: 1200px) {
+  .glass-header {
+    width: clamp(400px, 40vw, 700px);
+  }
+}
+
+/* Medium Desktop (1024px and below) - Optimized */
+@media (max-width: 1024px) {
+  .glass-header {
+    width: clamp(320px, 55vw, 600px);
+    padding: var(--spacing-xs) var(--spacing-sm);
+  }
+  
+  .main-nav ul {
+    gap: var(--nav-gap-tablet);
+  }
+  
+  .main-nav .nav-left,
+  .main-nav .nav-right {
+    gap: var(--nav-gap-tablet);
+  }
+  
+  .main-nav a {
+    font-size: var(--font-size-sm);
+    padding: var(--spacing-xs) var(--spacing-sm);
+  }
+}
+
+/* Large mobile/Small tablet (768px and below) - Optimized */
+@media (max-width: 768px) {
+  .glass-header {
+    width: clamp(250px, 75vw, 500px);
+    padding: var(--spacing-xs);
+  }
+  
+  .main-nav ul {
+    gap: var(--nav-gap-mobile);
+  }
+  
+  .main-nav .nav-left,
+  .main-nav .nav-right {
+    gap: var(--nav-gap-mobile);
+  }
+  
+  .main-nav a {
+    font-size: var(--font-size-sm);
+    padding: var(--spacing-xs);
+  }
+}
+
+/* Mobile devices (480px and below) - Optimized */
+@media (max-width: 480px) {
+  /* Hide desktop navigation */
+  .glass-header {
+    display: none;
+  }
+  
+  /* Show mobile top header */
+  .mobile-top-header {
+    display: flex;
+  }
+  
+  /* Show mobile bottom navigation */
+  .mobile-bottom-nav {
+    display: flex;
+  }
+  
+  /* Adjust main content for mobile nav and header */
+  #app-content {
+    padding-top: 60px; /* Height of mobile header */
+    padding-bottom: calc(var(--mobile-nav-height) + var(--spacing-sm));
+  }
+}
+
+/* Extra small devices (360px and below) - Optimized */
+@media (max-width: 360px) {
+  .mobile-bottom-nav {
+    padding: 0 var(--spacing-xs);
+  }
+  
+  .mobile-nav-menu {
+    gap: var(--spacing-xxs);
+    padding: 0 var(--spacing-xxs);
+  }
+  
+  .mobile-nav-item {
+    min-width: 50px;
+    max-width: 70px;
+    padding: var(--spacing-xxs) var(--spacing-xs);
+  }
+  
+  .mobile-nav-icon {
+    font-size: 16px;
+    margin-bottom: var(--spacing-xxs);
+  }
+  
+  .mobile-nav-label {
+    font-size: 9px;
+  }
+}
+
+/* Performance optimizations and accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .glass-header,
+  .main-nav a,
+  .mobile-bottom-nav,
+  .mobile-nav-item,
+  .nav-logo {
+    transition: none;
+    animation: none;
+  }
+}
+
+/* Performance optimizations */
+.glass-header,
+.nav-logo,
+.mobile-top-header,
+.mobile-bottom-nav,
+.mobile-logo {
+  transform: translateZ(0);
+  -webkit-transform: translateZ(0);
+}
+
+.nav-logo,
+.mobile-logo {
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: crisp-edges;
+}

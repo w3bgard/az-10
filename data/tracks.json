@@ -1,0 +1,2894 @@
+{
+  "tracks": [
+    {
+      "id": "wind-dorcci-20260923",
+      "basicInfo": {
+        "title": "WIND",
+        "artist": "Dorcci",
+        "trackType": "Single",
+        "releaseDate": "2026-09-23",
+        "label": "Love6boyz Recordings",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 0,
+        "numberOfVotes": 0
+      },
+      "productionCredits": {
+        "music": {
+          "executiveProducer": "Arda",
+          "musicProducer": "AndreOnBeat",
+          "soundEngineer": "Mansouri"
+        },
+        "video": {
+          "director": "Alireza Heydari"
+        }
+      },
+      "streamingLinks": {
+        "soundcloud": "https://soundcloud.com/dorcci/wind",
+        "fanlink": "https://stream.fanlink.tv/WIND"
+      },
+      "media": {
+        "coverArt": "./assets/images/Artists/Dorcci/Single/WIND.jpg",
+        "hasVideo": false
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "2:48"
+      }
+    },
+    {
+      "id": "edgebar-dorcci-20260805",
+      "basicInfo": {
+        "title": "EDGEBAR",
+        "artist": "Dorcci",
+        "trackType": "Single",
+        "releaseDate": "2026-08-05",
+        "label": "Love6boyz Recordings",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 0,
+        "numberOfVotes": 0
+      },
+      "productionCredits": {
+        "music": {
+          "executiveProducer": "Arda",
+          "musicProducer": "Wavebes",
+          "soundEngineer": "Mansouri, Dehghan"
+        },
+        "artwork": {
+          "albumArtDesigner": "Kitamerin"
+        },
+        "video": {
+          "director": "Sepehr Adivi"
+        }
+      },
+      "streamingLinks": {
+        "soundcloud": "https://soundcloud.com/dorcci/edgebar",
+        "fanlink": "https://fanlink.tv/EDGEBAR",
+        "youtube": "https://youtu.be/7vCDxvk1v18"
+      },
+      "media": {
+        "coverArt": "./assets/images/Artists/Dorcci/Single/EDGEBAR.jpg",
+        "hasVideo": true,
+        "videoUrl": "https://youtu.be/7vCDxvk1v18"
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "2:22"
+      }
+    },
+    {
+      "id": "hala-ghose-bokhor-dorcci-20260627",
+      "basicInfo": {
+        "title": "HALA GHOSE BOKHOR [UNRELEASED]",
+        "artist": "Dorcci",
+        "trackType": "Single",
+        "releaseDate": "2026-06-27",
+        "label": "Independent",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 0,
+        "numberOfVotes": 0
+      },
+      "productionCredits": {},
+      "streamingLinks": {
+        "soundcloud": "https://soundcloud.com/dorcci/hghb",
+        "fanlink": "https://fanlink.tv/HALA-GHOSE-BOKHOR"
+      },
+      "media": {
+        "coverArt": "./assets/images/Artists/Dorcci/Single/HALA GHOSE BOKHOR [UNRELEASED].jpg",
+        "hasVideo": false
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "3:35"
+      }
+    },
+    {
+      "id": "last-chance-dorcci-20251225",
+      "basicInfo": {
+        "title": "LAST CHANCE",
+        "artist": "Dorcci",
+        "trackType": "Single",
+        "releaseDate": "2025-12-25",
+        "label": "Love6boyz Recordings",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 0,
+        "numberOfVotes": 0
+      },
+      "productionCredits": {
+        "music": {
+          "executiveProducer": "Arda",
+          "musicProducer": "Therichpia",
+          "beatProducer": "Skeyez Beats",
+          "projectManager": "Nima DW"
+        },
+        "artwork": {
+          "albumArtDesigner": "Kitamerin"
+        },
+        "video": {
+          "director": "Pahlavani Brothers"
+        }
+      },
+      "streamingLinks": {
+        "soundcloud": "https://soundcloud.com/dorcci/last-chance",
+        "fanlink": "https://fanlink.tv/LAST-CHANCE",
+        "youtube": "https://youtu.be/lhdJWyKV1hI"
+      },
+      "media": {
+        "coverArt": "./assets/images/Artists/Dorcci/Single/LAST CHANCE.jpg",
+        "hasVideo": true,
+        "videoUrl": "https://youtu.be/lhdJWyKV1hI"
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "3:42"
+      }
+    },
+    {
+      "id": "moft-freestyle-dorcci-20251210",
+      "basicInfo": {
+        "title": "MOFT FREESTYLE",
+        "artist": "Dorcci",
+        "trackType": "Single",
+        "releaseDate": "2025-12-10",
+        "label": "Independent",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 0,
+        "numberOfVotes": 0
+      },
+      "productionCredits": {
+        "music": {
+          "executiveProducer": "Arda",
+          "beatProducer": "Moreshahin",
+          "soundEngineer": "Therichpia"
+        },
+        "artwork": {
+          "albumArtDesigner": "Kitamerin"
+        },
+        "video": {
+          "director": "Sayeodd"
+        }
+      },
+      "streamingLinks": {
+        "soundcloud": "https://soundcloud.com/dorcci/moft-freestyle"
+      },
+      "media": {
+        "coverArt": "./assets/images/Artists/Dorcci/Single/MOFT FREESTYLE.jpg",
+        "hasVideo": false
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "3:48"
+      }
+    },
+    {
+      "id": "kalafegi-2-dorcci-20250101",
+      "basicInfo": {
+        "title": "KALAFEGI 2 [UNRELEASED]",
+        "artist": "Dorcci",
+        "trackType": "Single",
+        "releaseDate": "2025-11-13",
+        "label": "Independent",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 0,
+        "numberOfVotes": 0
+      },
+      "productionCredits": {
+        "music": {
+          "beatProducers": [
+            "Dorcci",
+            "808 Persia"
+          ],
+          "executiveProducer": "Arda",
+          "projectManager": "Arda"
+        },
+        "artwork": {
+          "albumArtDesigner": "Saintrahmani"
+        }
+      },
+      "streamingLinks": {
+        "soundcloud": "https://soundcloud.com/dorcci/kalafegi-2",
+        "fanlink": "https://fanlink.tv/KALAFEGI-2"
+      },
+      "media": {
+        "coverArt": "./assets/images/Artists/Dorcci/Single/KALAFEGI 2 [UNRELEASED].jpg",
+        "hasVideo": false
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "3:48"
+      }
+    },
+    {
+      "id": "akharin-nafas-tlkhoon-20250101",
+      "basicInfo": {
+        "title": "Akharin Nafas",
+        "artist": "Tlkhoon",
+        "trackType": "Single",
+        "releaseDate": "2025-01-01",
+        "label": "Independent",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 0,
+        "numberOfVotes": 0
+      },
+      "productionCredits": {
+        "music": {
+          "musicProducer": "NoTsH",
+          "soundEngineer": "TheRichPia",
+          "executiveProducer": "Arda"
+        },
+        "artwork": {
+          "albumArtDesigner": "3ree.bbb"
+        },
+        "video": {
+          "directors": [
+            "Tlkhoon"
+          ],
+          "editors": [
+            "Sepehr Adivi"
+          ],
+          "colorGrading": [
+            "Sepehr Adivi"
+          ]
+        }
+      },
+      "streamingLinks": {
+        "soundcloud": "https://soundcloud.com/tlkhoon/akharin-nafas?si=eb83621fad5f42da86f6f1aeb5546469&utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing"
+      },
+      "media": {
+        "coverArt": "./assets/images/Artists/Tlkhoon/Single/Akharin Nafas.jpg",
+        "hasVideo": true,
+        "videoUrl": "URL_TO_VIDEO"
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "0:00"
+      }
+    },
+    {
+      "id": "javooni-tlkhoon-20250101",
+      "basicInfo": {
+        "title": "Javooni",
+        "artist": "Tlkhoon",
+        "trackType": "Single",
+        "releaseDate": "2025-01-01",
+        "label": "Independent",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 0,
+        "numberOfVotes": 0
+      },
+      "productionCredits": {
+        "music": {
+          "musicProducer": "Ali Janak, Danzzy",
+          "soundEngineer": "Mansouri",
+          "executiveProducer": "Arda"
+        },
+        "artwork": {
+          "albumArtDesigner": "3ree.bbb"
+        }
+      },
+      "streamingLinks": {
+        "soundcloud": "https://soundcloud.com/tlkhoon/javooni?si=d802084e3a4c48b29532512e3ba18728&utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing"
+      },
+      "media": {
+        "coverArt": "./assets/images/Artists/Tlkhoon/Single/Javooni.jpg",
+        "hasVideo": false
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "0:00"
+      }
+    },
+    {
+      "id": "what-we-do-in-the-shadows-tlkhoon-20250101",
+      "basicInfo": {
+        "title": "WHAT WE DO IN THE SHADOWS",
+        "artist": "Tlkhoon",
+        "trackType": "Single",
+        "releaseDate": "2025-01-01",
+        "label": "Love6boyz Recordings",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 0,
+        "numberOfVotes": 0
+      },
+      "productionCredits": {
+        "music": {
+          "beatProducers": [
+            "makn"
+          ],
+          "soundEngineer": "Mansoori",
+          "executiveProducer": "Arda",
+          "productionCoordinator": "Parsa Ghahremani"
+        },
+        "artwork": {
+          "albumArtDesigner": "XLIMBO"
+        }
+      },
+      "streamingLinks": {
+        "soundcloud": "https://soundcloud.com/tlkhoon/wwdis?si=ea48191396a04b7490187831c5755e25&utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing"
+      },
+      "media": {
+        "coverArt": "./assets/images/Artists/Tlkhoon/Single/WHAT WE DO IN THE SHADOWS.jpg",
+        "hasVideo": false
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "0:00"
+      }
+    },
+    {
+      "id": "021-tkay-20250101",
+      "basicInfo": {
+        "title": "021",
+        "artist": "Tkay",
+        "trackType": "Single",
+        "releaseDate": "2025-01-01",
+        "label": "Independent",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 0,
+        "numberOfVotes": 0
+      },
+      "productionCredits": {
+        "music": {
+          "musicProducer": "6ehtash",
+          "soundEngineer": "Svintkeys",
+          "executiveProducer": "Arda"
+        },
+        "artwork": {
+          "albumArtDesigner": "3ree.bbb"
+        }
+      },
+      "streamingLinks": {
+        "soundcloud": "https://soundcloud.com/tbhkr/021a?si=b1566d43196443089220b3b87cea326a&utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing"
+      },
+      "media": {
+        "coverArt": "./assets/images/Artists/Tkay/Single/021.jpg",
+        "hasVideo": false
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "0:00"
+      }
+    },
+    {
+      "id": "cap-na-taj-tkay-20250101",
+      "basicInfo": {
+        "title": "Cap Na Taj",
+        "artist": "Tkay",
+        "trackType": "Single",
+        "releaseDate": "2025-01-01",
+        "label": "Independent",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 0,
+        "numberOfVotes": 0
+      },
+      "productionCredits": {
+        "music": {
+          "soundEngineer": "Svintkeys",
+          "executiveProducer": "Arda"
+        }
+      },
+      "streamingLinks": {
+        "soundcloud": "https://soundcloud.com/tbhkr/cap-na-taj?si=ed19c2d1038a40f98226e6369b02b387&utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing"
+      },
+      "media": {
+        "coverArt": "./assets/images/Artists/Tkay/Single/Cap Na Taj.jpg",
+        "hasVideo": false
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "0:00"
+      }
+    },
+    {
+      "id": "jaayze-tkay-20250101",
+      "basicInfo": {
+        "title": "JAAYZE",
+        "artist": "Tkay",
+        "trackType": "Single",
+        "releaseDate": "2025-01-01",
+        "label": "Independent",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 0,
+        "numberOfVotes": 0
+      },
+      "productionCredits": {
+        "music": {
+          "musicProducer": "6ehtash",
+          "beatProducers": [
+            "6ehtash",
+            "Svintkeys"
+          ],
+          "soundEngineer": "Svintkeys",
+          "executiveProducer": "Arda"
+        },
+        "artwork": {
+          "albumArtDesigner": "Sepehradivi"
+        }
+      },
+      "streamingLinks": {
+        "soundcloud": "https://soundcloud.com/tbhkr/jaayze?si=d6710f94cc50422da07c8846829f5fce&utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing"
+      },
+      "media": {
+        "coverArt": "./assets/images/Artists/Tkay/Single/JAAYZE.jpg",
+        "hasVideo": false
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "0:00"
+      }
+    },
+    {
+      "id": "colombia-marcelo-20250101",
+      "basicInfo": {
+        "title": "Colombia",
+        "artist": "Marcelo",
+        "trackType": "Single",
+        "releaseDate": "2025-01-01",
+        "label": "ghettoneed808",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 0,
+        "numberOfVotes": 0
+      },
+      "productionCredits": {
+        "music": {
+          "beatProducers": [
+            "Yxungteezy",
+            "Herok1d"
+          ],
+          "soundEngineer": "Yxungteezy, lilsheen",
+          "executiveProducer": "YSB"
+        },
+        "artwork": {
+          "albumArtDesigner": "H8bibreza"
+        }
+      },
+      "streamingLinks": {
+        "soundcloud": "https://soundcloud.com/8000main/colombia?si=0b3a683a36ac44f188183ea3ca123724&utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing"
+      },
+      "media": {
+        "coverArt": "./assets/images/Artists/Marcelo/Single/Colombia.jpg",
+        "hasVideo": false
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "0:00"
+      }
+    },
+    {
+      "id": "young-morvarid-album-dorcci-20250221",
+      "basicInfo": {
+        "title": "YOUNG MORVARID",
+        "artist": "Dorcci",
+        "trackType": "Album",
+        "releaseDate": "2025-02-21",
+        "label": "Love6boyz Recordings",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 9.1,
+        "numberOfVotes": 245
+      },
+      "productionCredits": {
+        "music": {
+          "beatProducers": [
+            "HEYARNOLD",
+            "Ali Janak",
+            "YJ",
+            "6ehtash",
+            "Saintkeys",
+            "Mandassan",
+            "Mani FP",
+            "Soundrom",
+            "Moreshahin",
+            "K Roll",
+            "AndreOnBeat",
+            "Cedwood"
+          ],
+          "musicProducer": "Therichpia",
+          "executiveProducer": "Arda",
+          "soundEngineer": "Therichpia",
+          "productionCoordinator": "Soundrom",
+          "productionSupervisor": "Badca6ti",
+          "assistantCoordinator": "Cy6us"
+        },
+        "artwork": {
+          "albumArtDesigner": "Kitamerin",
+          "artworkColorDesigner": "3ree.bbb",
+          "albumPhotography": "Soundrom"
+        },
+        "video": {
+          "directors": [
+            "Soundrom",
+            "ExtraDreamz",
+            "NomadHeim",
+            "MTEEN",
+            "Dorcci"
+          ],
+          "editors": [
+            "MTEEN",
+            "Behrad RJ"
+          ],
+          "colorGrading": [
+            "MTEEN",
+            "NomadHeim",
+            "Behrad RJ",
+            "Sepehradivi"
+          ],
+          "dop": [
+            "Alireza Heydari",
+            "MTEEN",
+            "NomadHeim",
+            "Behrad RJ",
+            "Amir Boorian"
+          ]
+        }
+      },
+      "streamingLinks": {
+        "spotify": "https://spoti.fi/3o4r5r4",
+        "soundcloud": "https://soundcloud.com/dorcci/sets/young-morvarid",
+        "tidal": "https://bit.ly/3C2T156",
+        "appleMusic": "https://apple.co/43REzGW",
+        "fanlink": "https://album.fanlink.tv/YML"
+      },
+      "media": {
+        "coverArt": "./assets/images/Artists/Dorcci/tracks/Young Morvarid.jpg",
+        "hasVideo": true,
+        "videoUrl": "URL_TO_VIDEO"
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "45:28",
+        "totalTracks": 12,
+        "trackList": [
+          {
+            "trackNumber": 1,
+            "title": "GONAH",
+            "duration": "3:52"
+          },
+          {
+            "trackNumber": 2,
+            "title": "BE KOJA RESIDI",
+            "duration": "3:36"
+          },
+          {
+            "trackNumber": 3,
+            "title": "H2CO3",
+            "duration": "2:17"
+          },
+          {
+            "trackNumber": 4,
+            "title": "YELLOW",
+            "duration": "3:12"
+          },
+          {
+            "trackNumber": 5,
+            "title": "BAD FREESTYLE",
+            "duration": "3:28"
+          },
+          {
+            "trackNumber": 6,
+            "title": "BAD MAST",
+            "duration": "3:23"
+          },
+          {
+            "trackNumber": 7,
+            "title": "RED",
+            "duration": "2:56"
+          },
+          {
+            "trackNumber": 8,
+            "title": "TOO LATE",
+            "duration": "2:19"
+          },
+          {
+            "trackNumber": 9,
+            "title": "DIVOONE",
+            "duration": "2:14"
+          },
+          {
+            "trackNumber": 10,
+            "title": "ADDI",
+            "duration": "3:54"
+          },
+          {
+            "trackNumber": 11,
+            "title": "YOUNG MORVARID",
+            "duration": "2:48"
+          },
+          {
+            "trackNumber": 12,
+            "title": "BOY",
+            "duration": "2:47"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gonah-dorcci-20250221",
+      "basicInfo": {
+        "title": "GONAH",
+        "artist": "Dorcci",
+        "albumTitle": "YOUNG MORVARID",
+        "trackType": "Single",
+        "releaseDate": "2025-02-20",
+        "label": "Love6boyz Recordings",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 8.7,
+        "numberOfVotes": 89
+      },
+      "productionCredits": {
+        "music": {
+          "musicProducer": "Therichpia",
+          "beatProducer": "HEYARNOLD",
+          "executiveProducer": "Arda",
+          "soundEngineer": "Therichpia",
+          "productionCoordinator": "Soundrom",
+          "productionSupervisor": "Badca6ti",
+          "assistantCoordinator": "Cy6us",
+          "projectManager": "Arda"
+        },
+        "artwork": {
+          "albumLayoutDesigner": "Kitamerin",
+          "artworkColorDesigner": "3ree.bbb",
+          "albumPhotography": "Soundrom",
+          "albumArtDesigner": "Kitamerin"
+        },
+        "video": {
+          "directors": "Soundrom",
+          "dop": [
+            "Alireza Heydari",
+            "Mteen"
+          ],
+          "executiveProducers": [
+            "Parsa Ghahremani",
+            "Sepehr Salehi"
+          ],
+          "projectManager": "Arda",
+          "editor": "Mteen",
+          "colorGrading": "Mteen",
+          "photography": "Erfan Dashtabadi",
+          "firstAssistant": "Rasoul Heydari",
+          "cameraOperator": "Amirhossein Parto",
+          "bestBoy": "Taha Nahardani",
+          "productionManager": "Soundr0m",
+          "artDesigner": "Kitamerin",
+          "rental": "Masoud Zandi"
+        }
+      },
+      "streamingLinks": {
+        "spotify": "https://spoti.fi/3o4r5r4",
+        "soundcloud": "https://soundcloud.com/dorcci/gonah",
+        "tidal": "https://bit.ly/3C2T156",
+        "appleMusic": "https://apple.co/43REzGW",
+        "youtube": "https://youtu.be/B2rufByFoHI",
+        "fanlink": "https://album.fanlink.tv/YML"
+      },
+      "media": {
+        "coverArt": "./assets/images/Artists/Dorcci/tracks/Young Morvarid.jpg",
+        "hasVideo": true,
+        "videoUrl": "https://youtu.be/B2rufByFoHI"
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "3:52",
+        "albumTrackNumber": 1
+      }
+    },
+    {
+      "id": "be-koja-residi-dorcci-20250221",
+      "basicInfo": {
+        "title": "BE KOJA RESIDI",
+        "artist": "Dorcci",
+        "albumTitle": "YOUNG MORVARID",
+        "trackType": "Single",
+        "releaseDate": "2025-02-20",
+        "label": "Love6boyz Recordings",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 8.4,
+        "numberOfVotes": 67
+      },
+      "productionCredits": {
+        "music": {
+          "musicProducer": "Therichpia",
+          "beatProducer": "Ali Janak",
+          "executiveProducer": "Arda",
+          "soundEngineer": "Therichpia",
+          "productionCoordinator": "Soundrom",
+          "productionSupervisor": "Badca6ti",
+          "assistantCoordinator": "Cy6us"
+        },
+        "artwork": {
+          "albumLayoutDesigner": "Kitamerin",
+          "artworkColorDesigner": "3ree.bbb",
+          "albumPhotography": "Soundrom"
+        }
+      },
+      "streamingLinks": {
+        "spotify": "https://spoti.fi/3o4r5r4",
+        "soundcloud": "https://soundcloud.com/dorcci/be-koja-residi",
+        "tidal": "https://bit.ly/3C2T156",
+        "appleMusic": "https://apple.co/43REzGW",
+        "fanlink": "https://album.fanlink.tv/YML"
+      },
+      "media": {
+        "coverArt": "./assets/images/Artists/Dorcci/tracks/Young Morvarid.jpg",
+        "hasVideo": false
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "3:36",
+        "albumTrackNumber": 2,
+        "lyrics": [
+          "قبول نکردم",
+          "هرچی به من گفتیو",
+          "قبول ندارم",
+          "این همه بگاییو",
+          "کجای دنیا",
+          "وامونده قلبم؟ و",
+          "به کجا رسیدی؟",
+          "من هیچ جا نرسیدمو"
+        ]
+      }
+    },
+    {
+      "id": "h2co3-dorcci-20241029",
+      "basicInfo": {
+        "title": "H2CO3",
+        "artist": "Dorcci",
+        "albumTitle": "YOUNG MORVARID",
+        "trackType": "Single",
+        "releaseDate": "2024-10-28",
+        "label": "Love6boyz Recordings",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 8.5,
+        "numberOfVotes": 128
+      },
+      "productionCredits": {
+        "music": {
+          "beatProducer": "YJ",
+          "soundEngineer": "Therichpia",
+          "projectManager": "Arda",
+          "artDirection": "Saintrahmani",
+          "executiveProducer": "Arda"
+        },
+        "video": {
+          "directors": [
+            "ExtraDreamz",
+            "NomadHeim"
+          ],
+          "dop": [
+            "NomadHeim",
+            "Behrad RJ"
+          ],
+          "executiveProducer": "Arda",
+          "editor": "Behrad RJ",
+          "colorGrading": "NomadHeim",
+          "chiefLightingTechnician": "M.A. Moghimi",
+          "letterArt": "Silenslit",
+          "gaffer": "Amiram Moghimi",
+          "cameraOperators": [
+            "NomadHeim",
+            "Behrad RJ",
+            "Matin Behmand"
+          ],
+          "specialEffects": "Arash Aghabeik",
+          "firstAssistantDirector": "Parsa Zeinal",
+          "productionManager": "NomadHeim",
+          "setManager": "Meraj Abtahi",
+          "assistantSetDesigners": [
+            "Parsa Akbarian",
+            "Hesam Sheikhan",
+            "Amirreza Erfan"
+          ],
+          "bts": "Matin Behmand"
+        }
+      },
+      "streamingLinks": {
+        "spotify": "https://spoti.fi/3o4r5r4",
+        "soundcloud": "https://soundcloud.com/dorcci/h2co3",
+        "tidal": "https://bit.ly/3C2T156",
+        "appleMusic": "https://apple.co/43REzGW",
+        "youtube": "https://youtu.be/bQ_HtD4tPcQ",
+        "fanlink": "https://YML.fanlink.tv/H2CO3"
+      },
+      "media": {
+        "coverArt": "./assets/images/Artists/Dorcci/tracks/Young Morvarid.jpg",
+        "hasVideo": true,
+        "videoUrl": "https://youtu.be/bQ_HtD4tPcQ"
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "2:17",
+        "albumTrackNumber": 3,
+        "isFirstSingle": true,
+        "lyrics": [
+          "من از اون همه عشق کور نشدم و",
+          "تو چرا چشات نمی‌بینه الان دیگه منو؟",
+          "الان چی شد یهو تعریف نمی‌کنی از من و",
+          "این همه باریدن ابرام تموم نشد و",
+          "هیچ وقت حرفام تموم نشد و",
+          "فراموشی گرفتی یا فقط یادت رفته منو؟"
+        ]
+      }
+    },
+    {
+      "id": "yellow-dorcci-20250221",
+      "basicInfo": {
+        "title": "YELLOW",
+        "artist": "Dorcci",
+        "albumTitle": "YOUNG MORVARID",
+        "trackType": "Single",
+        "releaseDate": "2025-02-20",
+        "label": "Love6boyz Recordings",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 8.6,
+        "numberOfVotes": 72
+      },
+      "productionCredits": {
+        "music": {
+          "musicProducer": "Therichpia",
+          "beatProducers": [
+            "6ehtash",
+            "Saintkeys"
+          ],
+          "executiveProducer": "Arda",
+          "soundEngineer": "Therichpia",
+          "productionCoordinator": "Soundrom",
+          "productionSupervisor": "Badca6ti",
+          "assistantCoordinator": "Cy6us"
+        },
+        "artwork": {
+          "albumLayoutDesigner": "Kitamerin",
+          "artworkColorDesigner": "3ree.bbb",
+          "albumPhotography": "Soundrom"
+        }
+      },
+      "streamingLinks": {
+        "spotify": "https://spoti.fi/3o4r5r4",
+        "soundcloud": "https://soundcloud.com/dorcci/yellow",
+        "tidal": "https://bit.ly/3C2T156",
+        "appleMusic": "https://apple.co/43REzGW",
+        "fanlink": "https://album.fanlink.tv/YML"
+      },
+      "media": {
+        "coverArt": "./assets/images/Artists/Dorcci/tracks/Young Morvarid.jpg",
+        "hasVideo": false
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "3:12",
+        "albumTrackNumber": 4
+      }
+    },
+    {
+      "id": "bad-freestyle-dorcci-20250221",
+      "basicInfo": {
+        "title": "BAD FREESTYLE",
+        "artist": "Dorcci",
+        "albumTitle": "YOUNG MORVARID",
+        "trackType": "Single",
+        "releaseDate": "2025-02-20",
+        "label": "Love6boyz Recordings",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 8.3,
+        "numberOfVotes": 58
+      },
+      "productionCredits": {
+        "music": {
+          "musicProducer": "Therichpia",
+          "beatProducers": [
+            "Ali Janak",
+            "Mandassan"
+          ],
+          "executiveProducer": "Arda",
+          "soundEngineer": "Therichpia",
+          "productionCoordinator": "Soundrom",
+          "productionSupervisor": "Badca6ti",
+          "assistantCoordinator": "Cy6us"
+        },
+        "artwork": {
+          "albumLayoutDesigner": "Kitamerin",
+          "artworkColorDesigner": "3ree.bbb",
+          "albumPhotography": "Soundrom"
+        }
+      },
+      "streamingLinks": {
+        "spotify": "https://spoti.fi/3o4r5r4",
+        "soundcloud": "https://soundcloud.com/dorcci/bad-freestyle",
+        "tidal": "https://bit.ly/3C2T156",
+        "appleMusic": "https://apple.co/43REzGW",
+        "fanlink": "https://album.fanlink.tv/YML"
+      },
+      "media": {
+        "coverArt": "./assets/images/Artists/Dorcci/tracks/Young Morvarid.jpg",
+        "hasVideo": false
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "3:28",
+        "albumTrackNumber": 5
+      }
+    },
+    {
+      "id": "bad-mast-dorcci-20250221",
+      "basicInfo": {
+        "title": "BAD MAST",
+        "artist": "Dorcci",
+        "albumTitle": "YOUNG MORVARID",
+        "trackType": "Single",
+        "releaseDate": "2025-02-20",
+        "label": "Love6boyz Recordings",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 8.8,
+        "numberOfVotes": 94
+      },
+      "productionCredits": {
+        "music": {
+          "musicProducer": "Therichpia",
+          "beatProducer": "HEYARNOLD",
+          "executiveProducer": "Arda",
+          "soundEngineer": "Therichpia",
+          "productionCoordinator": "Soundrom",
+          "productionSupervisor": "Badca6ti",
+          "assistantCoordinator": "Cy6us"
+        },
+        "artwork": {
+          "albumLayoutDesigner": "Kitamerin",
+          "artworkColorDesigner": "3ree.bbb",
+          "albumPhotography": "Soundrom"
+        },
+        "video": {
+          "director": "ExtraDreamz",
+          "ac": [
+            "Pourya Parsii",
+            "Behrad RJ"
+          ],
+          "editingColorGrading": "Behrad RJ",
+          "specialThanks": "Sina Farahi"
+        }
+      },
+      "streamingLinks": {
+        "spotify": "https://spoti.fi/3o4r5r4",
+        "soundcloud": "https://soundcloud.com/dorcci/bad-mast",
+        "tidal": "https://bit.ly/3C2T156",
+        "appleMusic": "https://apple.co/43REzGW",
+        "youtube": "https://youtu.be/j8o8vZxsdiI",
+        "fanlink": "https://album.fanlink.tv/YML"
+      },
+      "media": {
+        "coverArt": "./assets/images/Artists/Dorcci/tracks/Young Morvarid.jpg",
+        "hasVideo": true,
+        "videoUrl": "https://youtu.be/j8o8vZxsdiI"
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "3:23",
+        "albumTrackNumber": 6
+      }
+    },
+    {
+      "id": "red-dorcci-20250221",
+      "basicInfo": {
+        "title": "RED",
+        "artist": "Dorcci",
+        "albumTitle": "YOUNG MORVARID",
+        "trackType": "Single",
+        "releaseDate": "2025-02-20",
+        "label": "Love6boyz Recordings",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 8.9,
+        "numberOfVotes": 103
+      },
+      "productionCredits": {
+        "music": {
+          "musicProducer": "Therichpia",
+          "beatProducers": [
+            "Mani FP",
+            "Soundrom"
+          ],
+          "executiveProducer": "Arda",
+          "soundEngineer": "Therichpia",
+          "productionCoordinator": "Soundrom",
+          "productionSupervisor": "Badca6ti",
+          "assistantCoordinator": "Cy6us"
+        },
+        "artwork": {
+          "albumLayoutDesigner": "Kitamerin",
+          "artworkColorDesigner": "3ree.bbb",
+          "albumPhotography": "Soundrom"
+        },
+        "video": {
+          "directors": "MTEEN",
+          "editor": "MTEEN",
+          "productionCoordinator": "Badca6t",
+          "assistantCoordinator": "Cy6us",
+          "executiveProducer": "Arda"
+        }
+      },
+      "streamingLinks": {
+        "spotify": "https://spoti.fi/3o4r5r4",
+        "soundcloud": "https://soundcloud.com/dorcci/red",
+        "tidal": "https://bit.ly/3C2T156",
+        "appleMusic": "https://apple.co/43REzGW",
+        "youtube": "https://youtu.be/pmOdDFTIoTU",
+        "fanlink": "https://album.fanlink.tv/YML"
+      },
+      "media": {
+        "coverArt": "./assets/images/Artists/Dorcci/tracks/Young Morvarid.jpg",
+        "hasVideo": true,
+        "videoUrl": "https://youtu.be/pmOdDFTIoTU"
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "2:56",
+        "albumTrackNumber": 7
+      }
+    },
+    {
+      "id": "too-late-dorcci-20250221",
+      "basicInfo": {
+        "title": "TOO LATE",
+        "artist": "Dorcci",
+        "albumTitle": "YOUNG MORVARID",
+        "trackType": "Single",
+        "releaseDate": "2025-02-20",
+        "label": "Love6boyz Recordings",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 9,
+        "numberOfVotes": 116
+      },
+      "productionCredits": {
+        "music": {
+          "musicProducer": "Therichpia",
+          "beatProducers": [
+            "Moreshahin",
+            "YJ"
+          ],
+          "executiveProducer": "Arda",
+          "soundEngineer": "Therichpia",
+          "productionCoordinator": "Soundrom",
+          "productionSupervisor": "Badca6ti",
+          "assistantCoordinator": "Cy6us"
+        },
+        "artwork": {
+          "albumLayoutDesigner": "Kitamerin",
+          "artworkColorDesigner": "3ree.bbb",
+          "albumPhotography": "Soundrom",
+          "albumArtDesigner": "Kitamerin"
+        },
+        "video": {
+          "directors": [
+            "Soundrom",
+            "Dorcci"
+          ],
+          "dop": "Amir Boorian",
+          "editor": "Mteen",
+          "colorGrading": "Mteen",
+          "executiveProducer": "Arda",
+          "lighting": [
+            "Hedayat Heydarpour",
+            "Farzad Ebrahimi",
+            "Ashkan Boorian"
+          ],
+          "photography": "Erfan Dashtabadi",
+          "productionManager": "Soundrom",
+          "productionCoordinator": "Badca6t",
+          "assistantCoordinator": "Cy6us",
+          "artDesigner": "Kitamerin"
+        }
+      },
+      "streamingLinks": {
+        "spotify": "https://spoti.fi/3o4r5r4",
+        "soundcloud": "https://soundcloud.com/dorcci/too-late",
+        "tidal": "https://bit.ly/3C2T156",
+        "appleMusic": "https://apple.co/43REzGW",
+        "youtube": "https://youtu.be/kQddx5oefbY",
+        "fanlink": "https://album.fanlink.tv/YML"
+      },
+      "media": {
+        "coverArt": "./assets/images/Artists/Dorcci/tracks/Young Morvarid.jpg",
+        "hasVideo": true,
+        "videoUrl": "https://youtu.be/kQddx5oefbY"
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "2:19",
+        "albumTrackNumber": 8
+      }
+    },
+    {
+      "id": "divoone-dorcci-20250221",
+      "basicInfo": {
+        "title": "DIVOONE",
+        "artist": "Dorcci",
+        "albumTitle": "YOUNG MORVARID",
+        "trackType": "Single",
+        "releaseDate": "2025-02-20",
+        "label": "Love6boyz Recordings",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 8.5,
+        "numberOfVotes": 81
+      },
+      "productionCredits": {
+        "music": {
+          "musicProducer": "Therichpia",
+          "beatProducers": [
+            "YJ",
+            "K Roll"
+          ],
+          "executiveProducer": "Arda",
+          "soundEngineer": "Therichpia",
+          "productionCoordinator": "Soundrom",
+          "productionSupervisor": "Badca6ti",
+          "assistantCoordinator": "Cy6us"
+        },
+        "artwork": {
+          "albumLayoutDesigner": "Kitamerin",
+          "artworkColorDesigner": "3ree.bbb",
+          "albumPhotography": "Soundrom"
+        },
+        "visualizer": {
+          "directors": "Soundrom",
+          "dop": "Amir Boorian",
+          "colorGrading": "Sepehradivi",
+          "lighting": "Ashkan Boorian",
+          "photography": "Mahdi Karami Mosleh"
+        }
+      },
+      "streamingLinks": {
+        "spotify": "https://spoti.fi/3o4r5r4",
+        "soundcloud": "https://soundcloud.com/dorcci/divoone",
+        "tidal": "https://bit.ly/3C2T156",
+        "appleMusic": "https://apple.co/43REzGW",
+        "youtube": "https://youtu.be/AOqP8jl0Mfc",
+        "fanlink": "https://album.fanlink.tv/YML"
+      },
+      "media": {
+        "coverArt": "./assets/images/Artists/Dorcci/tracks/Young Morvarid.jpg",
+        "hasVideo": true,
+        "videoUrl": "https://youtu.be/AOqP8jl0Mfc"
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "2:14",
+        "albumTrackNumber": 9
+      }
+    },
+    {
+      "id": "addi-dorcci-20250221",
+      "basicInfo": {
+        "title": "ADDI",
+        "artist": "Dorcci",
+        "albumTitle": "YOUNG MORVARID",
+        "trackType": "Single",
+        "releaseDate": "2025-02-20",
+        "label": "Love6boyz Recordings",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 8.7,
+        "numberOfVotes": 92
+      },
+      "productionCredits": {
+        "music": {
+          "musicProducer": "Therichpia",
+          "beatProducer": "AndreOnBeat",
+          "executiveProducer": "Arda",
+          "soundEngineer": "Therichpia",
+          "productionCoordinator": "Soundrom",
+          "productionSupervisor": "Badca6ti",
+          "assistantCoordinator": "Cy6us"
+        },
+        "artwork": {
+          "albumLayoutDesigner": "Kitamerin",
+          "artworkColorDesigner": "3ree.bbb",
+          "albumPhotography": "Soundrom"
+        }
+      },
+      "streamingLinks": {
+        "spotify": "https://spoti.fi/3o4r5r4",
+        "soundcloud": "https://soundcloud.com/dorcci/addi",
+        "tidal": "https://bit.ly/3C2T156",
+        "appleMusic": "https://apple.co/43REzGW",
+        "fanlink": "https://album.fanlink.tv/YML"
+      },
+      "media": {
+        "coverArt": "./assets/images/Artists/Dorcci/tracks/Young Morvarid.jpg",
+        "hasVideo": false
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "3:54",
+        "albumTrackNumber": 10,
+        "lyrics": [
+          "دیدی نبودم برام عادی نبود",
+          "نبودنم یه روز اینا برام عادی",
+          "نه که نبودم برام مهم نبود",
+          "مهم نبود، نمیکردم خودمو قاطی",
+          "دلم میخواست بزنم هم خودمو",
+          "صد بار دلم میخواست بزننم با تیر"
+        ]
+      }
+    },
+    {
+      "id": "young-morvarid-title-track-dorcci-20250221",
+      "basicInfo": {
+        "title": "YOUNG MORVARID",
+        "artist": "Dorcci",
+        "albumTitle": "YOUNG MORVARID",
+        "trackType": "Single",
+        "releaseDate": "2025-02-20",
+        "label": "Love6boyz Recordings",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 9.2,
+        "numberOfVotes": 187
+      },
+      "productionCredits": {
+        "music": {
+          "musicProducer": "Therichpia",
+          "beatProducer": "Cedwood",
+          "executiveProducer": "Arda",
+          "soundEngineer": "Therichpia",
+          "productionCoordinator": "Soundrom",
+          "productionSupervisor": "Badca6ti",
+          "assistantCoordinator": "Cy6us"
+        },
+        "artwork": {
+          "albumLayoutDesigner": "Kitamerin",
+          "artworkColorDesigner": "3ree.bbb",
+          "albumPhotography": "Soundrom"
+        },
+        "visualizer": {
+          "directors": "Soundrom",
+          "dop": "Amir Boorian",
+          "colorGrading": "Sepehradivi",
+          "lighting": "Ashkan Boorian",
+          "photography": "Mahdi Karami Mosleh"
+        }
+      },
+      "streamingLinks": {
+        "spotify": "https://spoti.fi/3o4r5r4",
+        "soundcloud": "https://soundcloud.com/dorcci/young-morvarid",
+        "tidal": "https://bit.ly/3C2T156",
+        "appleMusic": "https://apple.co/43REzGW",
+        "youtube": "https://youtu.be/SEgp3F6fPFU",
+        "fanlink": "https://album.fanlink.tv/YML"
+      },
+      "media": {
+        "coverArt": "./assets/images/Artists/Dorcci/Single/YOUNG MORVARID.jpg",
+        "hasVideo": true,
+        "videoUrl": "https://youtu.be/SEgp3F6fPFU"
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "2:48",
+        "albumTrackNumber": 11
+      }
+    },
+    {
+      "id": "boy-dorcci-20250221",
+      "basicInfo": {
+        "title": "BOY",
+        "artist": "Dorcci",
+        "albumTitle": "YOUNG MORVARID",
+        "trackType": "Single",
+        "releaseDate": "2025-02-20",
+        "label": "Love6boyz Recordings",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 8.6,
+        "numberOfVotes": 74
+      },
+      "productionCredits": {
+        "music": {
+          "musicProducer": "Therichpia",
+          "beatProducer": "AndreOnBeat",
+          "executiveProducer": "Arda",
+          "soundEngineer": "Therichpia",
+          "productionCoordinator": "Soundrom",
+          "productionSupervisor": "Badca6ti",
+          "assistantCoordinator": "Cy6us"
+        },
+        "artwork": {
+          "albumLayoutDesigner": "Kitamerin",
+          "artworkColorDesigner": "3ree.bbb",
+          "albumPhotography": "Soundrom"
+        },
+        "visualizer": {
+          "directors": "Soundrom",
+          "dop": "Amir Boorian",
+          "colorGrading": "Sepehradivi",
+          "lighting": "Ashkan Boorian",
+          "photography": "Mahdi Karami Mosleh"
+        }
+      },
+      "streamingLinks": {
+        "spotify": "https://spoti.fi/3o4r5r4",
+        "soundcloud": "https://soundcloud.com/dorcci/boy",
+        "tidal": "https://bit.ly/3C2T156",
+        "appleMusic": "https://apple.co/43REzGW",
+        "youtube": "https://youtu.be/LTFy6pIpFuc",
+        "fanlink": "https://album.fanlink.tv/YML"
+      },
+      "media": {
+        "coverArt": "./assets/images/Artists/Dorcci/tracks/Young Morvarid.jpg",
+        "hasVideo": true,
+        "videoUrl": "https://youtu.be/LTFy6pIpFuc"
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "2:47",
+        "albumTrackNumber": 12
+      }
+    },
+    {
+      "id": "million-dorcci-20240725",
+      "basicInfo": {
+        "title": "Million",
+        "artist": "Dorcci",
+        "trackType": "Single",
+        "releaseDate": "2024-07-25",
+        "label": "Independent",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 0,
+        "numberOfVotes": 0
+      },
+      "productionCredits": {
+        "music": {
+          "musicProducer": "Therichpia",
+          "beatProducer": "1Ajgar",
+          "projectManager": "Arda"
+        },
+        "video": {
+          "director": "Mteen"
+        }
+      },
+      "streamingLinks": {
+        "soundcloud": "https://soundcloud.com/dorcci/million",
+        "fanlink": "https://stream.fanlink.tv/Million",
+        "youtube": "https://youtu.be/hlytuyhg8fc"
+      },
+      "media": {
+        "coverArt": "./assets/images/Artists/Dorcci/Single/Million.jpg",
+        "hasVideo": true,
+        "videoUrl": "https://youtu.be/hlytuyhg8fc"
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "2:12"
+      }
+    },
+    {
+      "id": "behesht-dorcci-20240703",
+      "basicInfo": {
+        "title": "Behesht",
+        "artist": "Dorcci",
+        "trackType": "Single",
+        "releaseDate": "2024-07-03",
+        "label": "Independent",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 0,
+        "numberOfVotes": 0
+      },
+      "productionCredits": {
+        "music": {
+          "musicProducer": "Ashkan Kagan",
+          "beatProducers": [
+            "Ashkan Kagan",
+            "Mani FP"
+          ],
+          "projectManager": "Arda"
+        },
+        "video": {
+          "director": "Mteen"
+        }
+      },
+      "streamingLinks": {
+        "soundcloud": "https://soundcloud.com/dorcci/behesht",
+        "fanlink": "https://fanlink.tv/Behesht",
+        "youtube": "https://youtu.be/kjlR7rYg-Io"
+      },
+      "media": {
+        "coverArt": "./assets/images/Artists/Dorcci/Single/Behesht.jpg",
+        "hasVideo": true,
+        "videoUrl": "https://youtu.be/kjlR7rYg-Io"
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "2:07"
+      }
+    },
+    {
+      "id": "etemad-nadarm-bet-dorcci-20240601",
+      "basicInfo": {
+        "title": "Etemad Nadarm Bet",
+        "artist": "Dorcci",
+        "trackType": "Single",
+        "releaseDate": "2024-06-01",
+        "label": "Independent",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 0,
+        "numberOfVotes": 0
+      },
+      "productionCredits": {
+        "music": {
+          "beatProducers": [
+            "Sam Bajelan",
+            "K Roll"
+          ],
+          "projectManager": "Arda"
+        },
+        "artwork": {
+          "albumArtDesigner": "Rvdout"
+        }
+      },
+      "streamingLinks": {
+        "soundcloud": "https://soundcloud.com/dorcci/enb",
+        "fanlink": "https://fanlink.tv/ENB"
+      },
+      "media": {
+        "coverArt": "./assets/images/Artists/Dorcci/Single/Etemad Nadarm Bet.jpg",
+        "hasVideo": false
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "5:40"
+      }
+    },
+    {
+      "id": "surprise-dorcci-20240422",
+      "basicInfo": {
+        "title": "Surprise",
+        "artist": "Dorcci",
+        "trackType": "Single",
+        "releaseDate": "2024-04-22",
+        "label": "Independent",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 0,
+        "numberOfVotes": 0
+      },
+      "productionCredits": {
+        "music": {
+          "musicProducer": "Ashkan Kagan",
+          "projectManager": "Arda"
+        }
+      },
+      "streamingLinks": {
+        "soundcloud": "https://soundcloud.com/dorcci/surprise",
+        "fanlink": "https://fanlink.tv/SURPRISE"
+      },
+      "media": {
+        "coverArt": "./assets/images/Artists/Dorcci/Single/Surprise.jpg",
+        "hasVideo": false
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "3:40"
+      }
+    },
+    {
+      "id": "ghatle-amd-dorcci-20240419",
+      "basicInfo": {
+        "title": "Ghatle Amd",
+        "artist": "Dorcci",
+        "trackType": "Single",
+        "releaseDate": "2024-04-19",
+        "label": "Independent",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 0,
+        "numberOfVotes": 0
+      },
+      "productionCredits": {
+        "music": {
+          "beatProducers": [
+            "MoreShahin",
+            "Sam Bajelan",
+            "FeryFlame"
+          ],
+          "soundEngineer": "Therichpia",
+          "projectManager": "Arda"
+        }
+      },
+      "streamingLinks": {
+        "soundcloud": "https://soundcloud.com/dorcci/ghatleamd",
+        "fanlink": "https://fanlink.tv/Ghatle-Amd"
+      },
+      "media": {
+        "coverArt": "./assets/images/Artists/Dorcci/Single/Ghatle Amd.jpg",
+        "hasVideo": false
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "3:36"
+      }
+    },
+    {
+      "id": "ni-dorcci-20240413",
+      "basicInfo": {
+        "title": "Ni",
+        "artist": "Dorcci",
+        "trackType": "Single",
+        "releaseDate": "2024-04-13",
+        "label": "Independent",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 0,
+        "numberOfVotes": 0
+      },
+      "productionCredits": {
+        "music": {
+          "musicProducer": "Ashkan Kagan",
+          "beatProducers": [
+            "Kagan",
+            "6ehtash",
+            "Janak",
+            "DistortFlame"
+          ],
+          "projectManager": "Arda"
+        },
+        "artwork": {
+          "albumArtDesigner": "Saintrahmani"
+        }
+      },
+      "streamingLinks": {
+        "soundcloud": "https://soundcloud.com/dorcci/nii"
+      },
+      "media": {
+        "coverArt": "./assets/images/Artists/Dorcci/Single/Ni.jpg",
+        "hasVideo": false
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "4:03"
+      }
+    },
+    {
+      "id": "soot-dorcci-20240329",
+      "basicInfo": {
+        "title": "SOOT",
+        "artist": "Dorcci",
+        "trackType": "Single",
+        "releaseDate": "2024-03-29",
+        "label": "Independent",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 0,
+        "numberOfVotes": 0
+      },
+      "productionCredits": {
+        "music": {
+          "musicProducer": "Ashkan Kagan",
+          "beatProducers": [
+            "Ashkan Kagan",
+            "MoreShahin",
+            "Mani FP"
+          ],
+          "projectManager": "Arda"
+        },
+        "artwork": {
+          "albumArtDesigner": "Saintrahmani"
+        }
+      },
+      "streamingLinks": {
+        "soundcloud": "https://soundcloud.com/dorcci/soot",
+        "fanlink": "https://fanlink.tv/SOOT",
+        "youtube": "https://youtu.be/XghqxIuaKWw"
+      },
+      "media": {
+        "coverArt": "./assets/images/Artists/Dorcci/Single/SOOT.jpg",
+        "hasVideo": true,
+        "videoUrl": "https://youtu.be/XghqxIuaKWw"
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "3:17"
+      }
+    },
+    {
+      "id": "before-you-gone-dorcci-20240201",
+      "basicInfo": {
+        "title": "Before You Gone",
+        "artist": "Dorcci",
+        "trackType": "Single",
+        "releaseDate": "2024-02-01",
+        "label": "Independent",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 0,
+        "numberOfVotes": 0
+      },
+      "productionCredits": {
+        "music": {
+          "musicProducer": "Ashkan Kagan",
+          "beatProducers": [
+            "Ashkan Kagan",
+            "Matinam",
+            "Ali Janak"
+          ],
+          "projectManager": "Arda"
+        },
+        "artwork": {
+          "albumArtDesigner": "Villainflame"
+        },
+        "video": {
+          "director": "Mteen"
+        }
+      },
+      "streamingLinks": {
+        "soundcloud": "https://soundcloud.com/dorcci/byg",
+        "fanlink": "https://streamlink.to/BYG",
+        "youtube": "https://youtu.be/fwiUpo3wf_E"
+      },
+      "media": {
+        "coverArt": "./assets/images/Artists/Dorcci/Single/Before You Gone.jpg",
+        "hasVideo": true,
+        "videoUrl": "https://youtu.be/fwiUpo3wf_E"
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "2:57"
+      }
+    },
+    {
+      "id": "damn-things-dorcci-20230807",
+      "basicInfo": {
+        "title": "Damn Things",
+        "artist": "Dorcci",
+        "trackType": "Single",
+        "releaseDate": "2023-08-07",
+        "label": "Independent",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 0,
+        "numberOfVotes": 0
+      },
+      "productionCredits": {
+        "music": {
+          "executiveProducer": "Putak",
+          "beatProducers": [
+            "Ashkan Kagan",
+            "Mani FP"
+          ],
+          "projectManager": "Arda"
+        },
+        "artwork": {
+          "albumArtDesigner": "Saintrahmani"
+        },
+        "video": {
+          "director": "ExtraDreamz"
+        }
+      },
+      "streamingLinks": {
+        "soundcloud": "https://soundcloud.com/dorcci/damn-things",
+        "fanlink": "https://streamlink.to/DT",
+        "youtube": "https://youtu.be/xuuvA0QbGH8"
+      },
+      "media": {
+        "coverArt": "./assets/images/Artists/Dorcci/Single/Damn Things.jpg",
+        "hasVideo": true,
+        "videoUrl": "https://youtu.be/xuuvA0QbGH8"
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "3:48"
+      }
+    },
+    {
+      "id": "eshgh-dorcci-20230712",
+      "basicInfo": {
+        "title": "Eshgh",
+        "artist": "Dorcci",
+        "trackType": "Single",
+        "releaseDate": "2023-07-12",
+        "label": "Independent",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 0,
+        "numberOfVotes": 0
+      },
+      "productionCredits": {
+        "music": {
+          "musicProducer": "Ashkan Kagan",
+          "beatProducers": [
+            "Ashkan Kagan",
+            "Mandassan، Janak"
+          ],
+          "soundEngineer": "Ashkan Kagan",
+          "projectManager": "Arda"
+        },
+        "artwork": {
+          "albumArtDesigner": "Saintrahmani"
+        }
+      },
+      "streamingLinks": {
+        "soundcloud": "https://soundcloud.com/dorcci/eshgh",
+        "fanlink": "https://streamlink.to/Eshgh"
+      },
+      "media": {
+        "coverArt": "./assets/images/Artists/Dorcci/Single/Eshgh.jpg",
+        "hasVideo": false
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "4:05"
+      }
+    },
+    {
+      "id": "insincere-dorcci-20230507",
+      "basicInfo": {
+        "title": "Insincere",
+        "artist": "Dorcci",
+        "trackType": "Single",
+        "releaseDate": "2023-05-07",
+        "label": "Independent",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 0,
+        "numberOfVotes": 0
+      },
+      "productionCredits": {
+        "music": {
+          "soundEngineer": "Ashkan Kagan",
+          "projectManager": "Arda"
+        },
+        "artwork": {
+          "albumArtDesigner": "Saintrahmani"
+        }
+      },
+      "streamingLinks": {
+        "soundcloud": "https://soundcloud.com/dorcci/insincere",
+        "fanlink": "https://streamlink.to/Insincere",
+        "youtube": "https://youtu.be/avWr3zDoPtA"
+      },
+      "media": {
+        "coverArt": "./assets/images/Artists/Dorcci/Single/Insincere.jpg",
+        "hasVideo": true,
+        "videoUrl": "https://youtu.be/avWr3zDoPtA"
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "3:05"
+      }
+    },
+    {
+      "id": "legendary-dorcci-20230421",
+      "basicInfo": {
+        "title": "Legendary",
+        "artist": "Dorcci",
+        "trackType": "Single",
+        "releaseDate": "2023-04-21",
+        "label": "Independent",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 0,
+        "numberOfVotes": 0
+      },
+      "productionCredits": {
+        "music": {
+          "projectManager": "Arda"
+        },
+        "artwork": {
+          "albumArtDesigner": "Saintrahmani, Extradreamz"
+        }
+      },
+      "streamingLinks": {
+        "soundcloud": "https://soundcloud.com/dorcci/legendary",
+        "fanlink": "https://streamlink.to/Legendary"
+      },
+      "media": {
+        "coverArt": "./assets/images/Artists/Dorcci/Single/Legendary.jpg",
+        "hasVideo": false
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "3:38"
+      }
+    },
+    {
+      "id": "crazy-dorcci-20230317",
+      "basicInfo": {
+        "title": "Crazy",
+        "artist": "Dorcci",
+        "trackType": "Single",
+        "releaseDate": "2023-03-17",
+        "label": "Independent",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 0,
+        "numberOfVotes": 0
+      },
+      "productionCredits": {
+        "music": {
+          "projectManager": "Arda"
+        },
+        "artwork": {
+          "albumArtDesigner": "Saintrahmani"
+        }
+      },
+      "streamingLinks": {
+        "soundcloud": "https://soundcloud.com/dorcci/crazy",
+        "fanlink": "https://streamlink.to/CRAZY",
+        "youtube": "https://youtu.be/HfInMjnflfQ"
+      },
+      "media": {
+        "coverArt": "./assets/images/Artists/Dorcci/Single/Crazy.jpg",
+        "hasVideo": true,
+        "videoUrl": "https://youtu.be/HfInMjnflfQ"
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "2:23"
+      }
+    },
+    {
+      "id": "tariktarin-dorcci-20230221",
+      "basicInfo": {
+        "title": "Tariktarin",
+        "artist": "Dorcci",
+        "trackType": "Single",
+        "releaseDate": "2023-02-21",
+        "label": "Independent",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 0,
+        "numberOfVotes": 0
+      },
+      "productionCredits": {
+        "music": {
+          "musicProducer": "Dehghan",
+          "projectManager": "Arda"
+        },
+        "artwork": {
+          "albumArtDesigner": "Saintrahmani, Extradreamz"
+        },
+        "video": {
+          "director": "Extradreamz"
+        }
+      },
+      "streamingLinks": {
+        "soundcloud": "https://soundcloud.com/dorcci/tariktarin",
+        "fanlink": "https://streamlink.to/Tariktarin",
+        "youtube": "https://youtu.be/nkxY514xJwU"
+      },
+      "media": {
+        "coverArt": "./assets/images/Artists/Dorcci/Single/Tariktarin.jpg",
+        "hasVideo": true,
+        "videoUrl": "https://youtu.be/nkxY514xJwU"
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "3:22"
+      }
+    },
+    {
+      "id": "omran-dorcci-20230204",
+      "basicInfo": {
+        "title": "Omran",
+        "artist": "Dorcci",
+        "trackType": "Single",
+        "releaseDate": "2023-02-04",
+        "label": "Independent",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 0,
+        "numberOfVotes": 0
+      },
+      "productionCredits": {
+        "music": {
+          "musicProducer": "Trifreeze, LeeDrooy, Daniel Taylor",
+          "soundEngineer": "Ashkan Kagan",
+          "projectManager": "Arda"
+        },
+        "artwork": {
+          "albumArtDesigner": "Saintrahmani"
+        },
+        "video": {
+          "director": "Farshad 4life"
+        }
+      },
+      "streamingLinks": {
+        "soundcloud": "https://soundcloud.com/dorcci/omran",
+        "fanlink": "https://streamlink.to/Omran"
+      },
+      "media": {
+        "coverArt": "./assets/images/Artists/Dorcci/Single/Omran.jpg",
+        "hasVideo": false
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "1:47"
+      }
+    },
+    {
+      "id": "dont-dorcci-20221222",
+      "basicInfo": {
+        "title": "Dont",
+        "artist": "Dorcci",
+        "trackType": "Single",
+        "releaseDate": "2022-12-22",
+        "label": "Independent",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 0,
+        "numberOfVotes": 0
+      },
+      "productionCredits": {
+        "music": {
+          "musicProducer": "Ashkan Kagan, yxnglost",
+          "projectManager": "Arda"
+        },
+        "artwork": {
+          "albumArtDesigner": "Milad Pahlavani"
+        }
+      },
+      "streamingLinks": {
+        "soundcloud": "https://soundcloud.com/dorcci/dont",
+        "fanlink": "https://streamlink.to/Dont"
+      },
+      "media": {
+        "coverArt": "./assets/images/Artists/Dorcci/Single/Dont.jpg",
+        "hasVideo": false
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "3:09"
+      }
+    },
+    {
+      "id": "riri-dorcci-20220726",
+      "basicInfo": {
+        "title": "RIRI",
+        "artist": "Dorcci",
+        "trackType": "Single",
+        "releaseDate": "2022-07-26",
+        "label": "Independent",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 0,
+        "numberOfVotes": 0
+      },
+      "productionCredits": {
+        "music": {
+          "beatProducer": "6ehtash",
+          "projectManager": "Arda"
+        },
+        "artwork": {
+          "albumArtDesigner": "Saintrahmani"
+        }
+      },
+      "streamingLinks": {
+        "soundcloud": "https://soundcloud.com/dorcci/riri",
+        "fanlink": "https://streamlink.to/RIRI"
+      },
+      "media": {
+        "coverArt": "./assets/images/Artists/Dorcci/Single/RIRI.jpg",
+        "hasVideo": false
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "2:40"
+      }
+    },
+    {
+      "id": "memphis-dorcci-20220717",
+      "basicInfo": {
+        "title": "Memphis",
+        "artist": "Dorcci",
+        "trackType": "Single",
+        "releaseDate": "2022-07-17",
+        "label": "Independent",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 0,
+        "numberOfVotes": 0
+      },
+      "productionCredits": {
+        "music": {
+          "beatProducer": "Leedrooy",
+          "projectManager": "Arda"
+        },
+        "artwork": {
+          "albumArtDesigner": "Saintrahmani"
+        }
+      },
+      "streamingLinks": {
+        "soundcloud": "https://soundcloud.com/dorcci/memphis",
+        "fanlink": "https://streamlink.to/Memphis"
+      },
+      "media": {
+        "coverArt": "./assets/images/Artists/Dorcci/Single/Memphis.jpg",
+        "hasVideo": false
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "2:52"
+      }
+    },
+    {
+      "id": "painful-love-dorcci-20220606",
+      "basicInfo": {
+        "title": "PAINFUL LOVE",
+        "artist": "Dorcci",
+        "trackType": "Single",
+        "releaseDate": "2022-06-06",
+        "label": "Independent",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 0,
+        "numberOfVotes": 0
+      },
+      "productionCredits": {
+        "music": {
+          "projectManager": "Arda"
+        },
+        "artwork": {
+          "albumArtDesigner": "Pahlavani brothers"
+        },
+        "video": {
+          "director": "Pahlavani brothers"
+        }
+      },
+      "streamingLinks": {
+        "soundcloud": "https://soundcloud.com/dorcci/painful-love",
+        "fanlink": "https://streamlink.to/PAINFUL-LOVE",
+        "youtube": "https://youtu.be/Nt7YFFu8kOo"
+      },
+      "media": {
+        "coverArt": "./assets/images/Artists/Dorcci/Single/PAINFUL LOVE.jpg",
+        "hasVideo": true,
+        "videoUrl": "https://youtu.be/Nt7YFFu8kOo"
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "2:22"
+      }
+    },
+    {
+      "id": "pile-dorcci-20220511",
+      "basicInfo": {
+        "title": "PILE",
+        "artist": "Dorcci",
+        "trackType": "Single",
+        "releaseDate": "2022-05-11",
+        "label": "Independent",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 0,
+        "numberOfVotes": 0
+      },
+      "productionCredits": {
+        "music": {
+          "beatProducer": "Dorcci",
+          "projectManager": "Arda"
+        },
+        "artwork": {
+          "albumArtDesigner": "Saintrahmani"
+        }
+      },
+      "streamingLinks": {
+        "soundcloud": "https://soundcloud.com/dorcci/pile",
+        "fanlink": "https://streamlink.to/PILE",
+        "youtube": "https://youtu.be/lxOCl6NRQgo"
+      },
+      "media": {
+        "coverArt": "./assets/images/Artists/Dorcci/Single/PILE.jpg",
+        "hasVideo": true,
+        "videoUrl": "https://youtu.be/lxOCl6NRQgo"
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "2:55"
+      }
+    },
+    {
+      "id": "typ-dorcci-20220502",
+      "basicInfo": {
+        "title": "TYP",
+        "artist": "Dorcci",
+        "trackType": "Single",
+        "releaseDate": "2022-05-02",
+        "label": "Independent",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 0,
+        "numberOfVotes": 0
+      },
+      "productionCredits": {
+        "music": {
+          "beatProducers": [
+            "6ehtash",
+            "Svintkeys",
+            "WeirdMahdi"
+          ]
+        },
+        "artwork": {
+          "albumArtDesigner": "Milad Pahlevani"
+        }
+      },
+      "streamingLinks": {
+        "soundcloud": "https://soundcloud.com/dorcci/typ",
+        "fanlink": "https://streamlink.to/TYP",
+        "youtube": "https://youtu.be/CGsh1_6R5ME"
+      },
+      "media": {
+        "coverArt": "./assets/images/Artists/Dorcci/Single/TYP.jpg",
+        "hasVideo": true,
+        "videoUrl": "https://youtu.be/CGsh1_6R5ME"
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "2:51"
+      }
+    },
+    {
+      "id": "kalafegi-dorcci-20220311",
+      "basicInfo": {
+        "title": "KALAFEGI",
+        "artist": "Dorcci",
+        "trackType": "Single",
+        "releaseDate": "2022-03-11",
+        "label": "Independent",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 0,
+        "numberOfVotes": 0
+      },
+      "productionCredits": {
+        "artwork": {
+          "albumArtDesigner": "Saintrahmani"
+        }
+      },
+      "streamingLinks": {
+        "soundcloud": "https://soundcloud.com/dorcci/kalafegi",
+        "fanlink": "https://streamlink.to/Kalafegi"
+      },
+      "media": {
+        "coverArt": "./assets/images/Artists/Dorcci/Single/KALAFEGI.jpg",
+        "hasVideo": false
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "3:56"
+      }
+    },
+    {
+      "id": "misoozam-dorcci-20211126",
+      "basicInfo": {
+        "title": "Misoozam",
+        "artist": "Dorcci",
+        "trackType": "Single",
+        "releaseDate": "2021-11-26",
+        "label": "Independent",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 0,
+        "numberOfVotes": 0
+      },
+      "productionCredits": {
+        "music": {
+          "musicProducer": "Dorcci",
+          "projectManager": "Arda"
+        },
+        "artwork": {
+          "albumArtDesigner": "Kitamerin"
+        }
+      },
+      "streamingLinks": {
+        "soundcloud": "https://soundcloud.com/dorcci/dorcci-misoozam"
+      },
+      "media": {
+        "coverArt": "./assets/images/Artists/Dorcci/Single/Misoozam.jpg",
+        "hasVideo": false
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "2:22"
+      }
+    },
+    {
+      "id": "sunrise-dorcci-20211112",
+      "basicInfo": {
+        "title": "Sunrise (Freestyle)",
+        "artist": "Dorcci",
+        "trackType": "Single",
+        "releaseDate": "2021-11-12",
+        "label": "Independent",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 0,
+        "numberOfVotes": 0
+      },
+      "productionCredits": {
+        "artwork": {
+          "albumArtDesigner": "Saintrahmani"
+        }
+      },
+      "streamingLinks": {
+        "soundcloud": "https://soundcloud.com/dorcci/sunrise",
+        "fanlink": "https://streamlink.to/Sunrise"
+      },
+      "media": {
+        "coverArt": "./assets/images/Artists/Dorcci/Single/Sunrise (Freestyle).jpg",
+        "hasVideo": false
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "2:27"
+      }
+    },
+    {
+      "id": "kxsnne-dorcci-20241015",
+      "basicInfo": {
+        "title": "KXSNNE [UNRELEASED]",
+        "artist": "Dorcci",
+        "trackType": "Single",
+        "releaseDate": "2025-01-10",
+        "label": "Independent",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 8.8
+      },
+      "productionCredits": {
+        "music": {
+          "beatProducer": "6ehtash",
+          "soundEngineer": "Therichpia",
+          "projectManager": "Arda",
+          "artDirection": "Sepehr Adivi"
+        }
+      },
+      "streamingLinks": {
+        "soundcloud": "https://soundcloud.com/dorcci/kxsnne",
+        "fanlink": "https://fanlink.tv/KXSNNE"
+      },
+      "media": {
+        "coverArt": "./assets/images/Artists/Dorcci/Single/KXSNNE [UNRELEASED].jpg",
+        "hasVideo": false
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "3:35"
+      }
+    },
+    {
+      "id": "morvarid-dorcci-20240928",
+      "basicInfo": {
+        "title": "Morvarid",
+        "artist": "Dorcci",
+        "trackType": "Single",
+        "releaseDate": "2024-09-28",
+        "label": "Love6boyz Recordings",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 8.9
+      },
+      "productionCredits": {
+        "music": {
+          "beatProducer": "Dehghan",
+          "soundEngineer": "Dehghan",
+          "projectManager": "Arda",
+          "artDirection": "Saintrahmani"
+        },
+        "video": {
+          "director": "ExtraDreamz",
+          "visualEffects": "Son Of Space"
+        }
+      },
+      "streamingLinks": {
+        "soundcloud": "https://soundcloud.com/saeed-dehghan/morvarid"
+      },
+      "media": {
+        "coverArt": "https://az-10-bucket.storage.iran.liara.space/artists/Dorcci/Track%20Covers/Morvarid%20-%20AZ10.jpeg",
+        "hasVideo": true,
+        "videoUrl": "URL_TO_VIDEO"
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "4:10"
+      }
+    },
+    {
+      "id": "dorcci-talke-rozam-20240901",
+      "basicInfo": {
+        "title": "Talke Rozam",
+        "artist": "Dorcci",
+        "albumTitle": "Lost Tape: Unplugged Disk - LP",
+        "trackType": "Single",
+        "releaseDate": "2024-09-01",
+        "label": "DORCCI LEAKS",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 7.7,
+        "numberOfVotes": 0
+      },
+      "productionCredits": {},
+      "streamingLinks": {
+        "youtube": "URL_TO_YOUTUBE"
+      },
+      "media": {
+        "coverArt": "https://az-10-bucket.storage.iran.liara.space/artists/Dorcci/Track%20Covers/Album/Lost%20Tape%3A%20Unplugged%20Disk/Lost%20Tape%20-%20Unplugged%20Disk%20-%20AZ10.jpeg",
+        "hasVideo": false
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "2:50"
+      }
+    },
+    {
+      "id": "dorcci-trapim-injou-20240901",
+      "basicInfo": {
+        "title": "Trapim Injou (with TLKHOON, ERAFM)",
+        "artist": "Dorcci",
+        "albumTitle": "Lost Tape: Unplugged Disk - LP",
+        "trackType": "Single",
+        "releaseDate": "2024-09-01",
+        "label": "DORCCI LEAKS",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 0,
+        "numberOfVotes": 0
+      },
+      "productionCredits": {},
+      "streamingLinks": {
+        "youtube": "URL_TO_YOUTUBE"
+      },
+      "media": {
+        "coverArt": "https://az-10-bucket.storage.iran.liara.space/artists/Dorcci/Track%20Covers/Album/Lost%20Tape%3A%20Unplugged%20Disk/Lost%20Tape%20-%20Unplugged%20Disk%20-%20AZ10.jpeg",
+        "hasVideo": false
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "3:27"
+      }
+    },
+    {
+      "id": "dorcci-del-20240901",
+      "basicInfo": {
+        "title": "Del",
+        "artist": "Dorcci",
+        "albumTitle": "Lost Tape: Unplugged Disk - LP",
+        "trackType": "Single",
+        "releaseDate": "2024-09-01",
+        "label": "DORCCI LEAKS",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 9.1,
+        "numberOfVotes": 0
+      },
+      "productionCredits": {},
+      "streamingLinks": {
+        "youtube": "URL_TO_YOUTUBE"
+      },
+      "media": {
+        "coverArt": "https://az-10-bucket.storage.iran.liara.space/artists/Dorcci/Track%20Covers/Album/Lost%20Tape%3A%20Unplugged%20Disk/Lost%20Tape%20-%20Unplugged%20Disk%20-%20AZ10.jpeg",
+        "hasVideo": false
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "4:34"
+      }
+    },
+    {
+      "id": "dorcci-loop-20240901",
+      "basicInfo": {
+        "title": "Loop",
+        "artist": "Dorcci",
+        "albumTitle": "Lost Tape: Unplugged Disk - LP",
+        "trackType": "Single",
+        "releaseDate": "2024-09-01",
+        "label": "DORCCI LEAKS",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 0,
+        "numberOfVotes": 0
+      },
+      "productionCredits": {},
+      "streamingLinks": {
+        "youtube": "URL_TO_YOUTUBE"
+      },
+      "media": {
+        "coverArt": "https://az-10-bucket.storage.iran.liara.space/artists/Dorcci/Track%20Covers/Album/Lost%20Tape%3A%20Unplugged%20Disk/Lost%20Tape%20-%20Unplugged%20Disk%20-%20AZ10.jpeg",
+        "hasVideo": false
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "3:31"
+      }
+    },
+    {
+      "id": "dorcci-vase-to-20240901",
+      "basicInfo": {
+        "title": "Vase To",
+        "artist": "Dorcci",
+        "albumTitle": "Lost Tape: Unplugged Disk - LP",
+        "trackType": "Single",
+        "releaseDate": "2024-09-01",
+        "label": "DORCCI LEAKS",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 0,
+        "numberOfVotes": 0
+      },
+      "productionCredits": {},
+      "streamingLinks": {
+        "youtube": "URL_TO_YOUTUBE"
+      },
+      "media": {
+        "coverArt": "https://az-10-bucket.storage.iran.liara.space/artists/Dorcci/Track%20Covers/Album/Lost%20Tape%3A%20Unplugged%20Disk/Lost%20Tape%20-%20Unplugged%20Disk%20-%20AZ10.jpeg",
+        "hasVideo": false
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "3:27"
+      }
+    },
+    {
+      "id": "dorcci-baroon-20240901",
+      "basicInfo": {
+        "title": "Baroon",
+        "artist": "Dorcci",
+        "albumTitle": "Lost Tape: Unplugged Disk - LP",
+        "trackType": "Single",
+        "releaseDate": "2024-09-01",
+        "label": "DORCCI LEAKS",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 0,
+        "numberOfVotes": 0
+      },
+      "productionCredits": {},
+      "streamingLinks": {
+        "youtube": "URL_TO_YOUTUBE"
+      },
+      "media": {
+        "coverArt": "https://az-10-bucket.storage.iran.liara.space/artists/Dorcci/Track%20Covers/Album/Lost%20Tape%3A%20Unplugged%20Disk/Lost%20Tape%20-%20Unplugged%20Disk%20-%20AZ10.jpeg",
+        "hasVideo": false
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "2:19"
+      }
+    },
+    {
+      "id": "dorcci-6-20240901",
+      "basicInfo": {
+        "title": "6",
+        "artist": "Dorcci",
+        "albumTitle": "Lost Tape: Unplugged Disk - LP",
+        "trackType": "Single",
+        "releaseDate": "2024-09-01",
+        "label": "DORCCI LEAKS",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 0,
+        "numberOfVotes": 0
+      },
+      "productionCredits": {},
+      "streamingLinks": {
+        "youtube": "URL_TO_YOUTUBE"
+      },
+      "media": {
+        "coverArt": "https://az-10-bucket.storage.iran.liara.space/artists/Dorcci/Track%20Covers/Album/Lost%20Tape%3A%20Unplugged%20Disk/Lost%20Tape%20-%20Unplugged%20Disk%20-%20AZ10.jpeg",
+        "hasVideo": false
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "3:06"
+      }
+    },
+    {
+      "id": "dorcci-lonely-20240901",
+      "basicInfo": {
+        "title": "Lonely",
+        "artist": "Dorcci",
+        "albumTitle": "Lost Tape: Unplugged Disk - LP",
+        "trackType": "Single",
+        "releaseDate": "2024-09-01",
+        "label": "DORCCI LEAKS",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 0,
+        "numberOfVotes": 0
+      },
+      "productionCredits": {},
+      "streamingLinks": {
+        "youtube": "URL_TO_YOUTUBE"
+      },
+      "media": {
+        "coverArt": "https://az-10-bucket.storage.iran.liara.space/artists/Dorcci/Track%20Covers/Album/Lost%20Tape%3A%20Unplugged%20Disk/Lost%20Tape%20-%20Unplugged%20Disk%20-%20AZ10.jpeg",
+        "hasVideo": false
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "3:13"
+      }
+    },
+    {
+      "id": "dorcci-taghsir-man-nandaz-20240901",
+      "basicInfo": {
+        "title": "Taghsir Man Nandaz",
+        "artist": "Dorcci",
+        "albumTitle": "Lost Tape: Unplugged Disk - LP",
+        "trackType": "Single",
+        "releaseDate": "2024-09-01",
+        "label": "DORCCI LEAKS",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 0,
+        "numberOfVotes": 0
+      },
+      "productionCredits": {},
+      "streamingLinks": {
+        "youtube": "URL_TO_YOUTUBE"
+      },
+      "media": {
+        "coverArt": "https://az-10-bucket.storage.iran.liara.space/artists/Dorcci/Track%20Covers/Album/Lost%20Tape%3A%20Unplugged%20Disk/Lost%20Tape%20-%20Unplugged%20Disk%20-%20AZ10.jpeg",
+        "hasVideo": false
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "3:19"
+      }
+    },
+    {
+      "id": "dorcci-tehran-bozorg-20240901",
+      "basicInfo": {
+        "title": "Tehran Bozorg",
+        "artist": "Dorcci",
+        "albumTitle": "Lost Tape: Unplugged Disk - LP",
+        "trackType": "Single",
+        "releaseDate": "2024-09-01",
+        "label": "DORCCI LEAKS",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 0,
+        "numberOfVotes": 0
+      },
+      "productionCredits": {},
+      "streamingLinks": {
+        "youtube": "URL_TO_YOUTUBE"
+      },
+      "media": {
+        "coverArt": "https://az-10-bucket.storage.iran.liara.space/artists/Dorcci/Track%20Covers/Album/Lost%20Tape%3A%20Unplugged%20Disk/Lost%20Tape%20-%20Unplugged%20Disk%20-%20AZ10.jpeg",
+        "hasVideo": false
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "3:12"
+      }
+    },
+    {
+      "id": "dorcci-ghalbam-20240901",
+      "basicInfo": {
+        "title": "Ghalbam",
+        "artist": "Dorcci",
+        "albumTitle": "Lost Tape: Unplugged Disk - LP",
+        "trackType": "Single",
+        "releaseDate": "2024-09-01",
+        "label": "DORCCI LEAKS",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 0,
+        "numberOfVotes": 0
+      },
+      "productionCredits": {},
+      "streamingLinks": {
+        "youtube": "URL_TO_YOUTUBE"
+      },
+      "media": {
+        "coverArt": "https://az-10-bucket.storage.iran.liara.space/artists/Dorcci/Track%20Covers/Album/Lost%20Tape%3A%20Unplugged%20Disk/Lost%20Tape%20-%20Unplugged%20Disk%20-%20AZ10.jpeg",
+        "hasVideo": false
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "4:23"
+      }
+    },
+    {
+      "id": "dorcci-door-nasho-20240901",
+      "basicInfo": {
+        "title": "Door Nasho",
+        "artist": "Dorcci",
+        "albumTitle": "Lost Tape: Unplugged Disk - LP",
+        "trackType": "Single",
+        "releaseDate": "2024-09-01",
+        "label": "DORCCI LEAKS",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 0,
+        "numberOfVotes": 0
+      },
+      "productionCredits": {},
+      "streamingLinks": {
+        "youtube": "URL_TO_YOUTUBE"
+      },
+      "media": {
+        "coverArt": "https://az-10-bucket.storage.iran.liara.space/artists/Dorcci/Track%20Covers/Album/Lost%20Tape%3A%20Unplugged%20Disk/Lost%20Tape%20-%20Unplugged%20Disk%20-%20AZ10.jpeg",
+        "hasVideo": false
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "3:14"
+      }
+    },
+    {
+      "id": "nova-rising-star-20241115",
+      "basicInfo": {
+        "title": "City Lights",
+        "artist": "Nova",
+        "trackType": "Single",
+        "releaseDate": "2024-11-15",
+        "label": "Independent",
+        "category": "underground"
+      },
+      "stats": {
+        "communityRating": 7.8,
+        "numberOfVotes": 15
+      },
+      "productionCredits": {
+        "music": {
+          "beatProducer": "ShadowBeats",
+          "soundEngineer": "Nova",
+          "projectManager": "Independent"
+        }
+      },
+      "streamingLinks": {
+        "soundcloud": "URL_TO_SOUNDCLOUD",
+        "youtube": "URL_TO_YOUTUBE"
+      },
+      "media": {
+        "coverArt": "https://az-10-bucket.storage.iran.liara.space/artists/Dorcci/Track%20Covers/H2CO3%20-%20az10.jpg",
+        "hasVideo": false
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "3:45"
+      }
+    },
+    {
+      "id": "echo-underground-20241110",
+      "basicInfo": {
+        "title": "Street Dreams",
+        "artist": "Echo",
+        "trackType": "Single",
+        "releaseDate": "2024-11-10",
+        "label": "Underground Collective",
+        "category": "underground"
+      },
+      "stats": {
+        "communityRating": 8.2,
+        "numberOfVotes": 23
+      },
+      "productionCredits": {
+        "music": {
+          "beatProducer": "DarkVibes",
+          "soundEngineer": "MixMaster",
+          "projectManager": "Echo"
+        }
+      },
+      "streamingLinks": {
+        "soundcloud": "URL_TO_SOUNDCLOUD",
+        "bandcamp": "URL_TO_BANDCAMP"
+      },
+      "media": {
+        "coverArt": "https://az-10-bucket.storage.iran.liara.space/artists/Dorcci/Track%20Covers/KXSNNE%20-%20az10.jpg",
+        "hasVideo": true,
+        "videoUrl": "URL_TO_VIDEO"
+      },
+      "metadata": {
+        "explicit": true,
+        "duration": "4:12"
+      }
+    },
+    {
+      "id": "flux-emergence-20241105",
+      "basicInfo": {
+        "title": "Breakthrough",
+        "artist": "Flux",
+        "trackType": "Single",
+        "releaseDate": "2024-11-05",
+        "label": "Rising Records",
+        "category": "underground"
+      },
+      "stats": {
+        "communityRating": 7.5,
+        "numberOfVotes": 31
+      },
+      "productionCredits": {
+        "music": {
+          "beatProducer": "NextLevel",
+          "soundEngineer": "SonicBoom",
+          "projectManager": "Flux"
+        }
+      },
+      "streamingLinks": {
+        "spotify": "URL_TO_SPOTIFY",
+        "soundcloud": "URL_TO_SOUNDCLOUD"
+      },
+      "media": {
+        "coverArt": "https://az-10-bucket.storage.iran.liara.space/artists/Dorcci/Track%20Covers/Morvarid%20-%20AZ10.jpeg",
+        "hasVideo": false
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "3:28"
+      }
+    },
+    {
+      "id": "cipher-underground-20241101",
+      "basicInfo": {
+        "title": "Code Switch",
+        "artist": "Cipher",
+        "trackType": "Single",
+        "releaseDate": "2024-11-01",
+        "label": "Digital Underground",
+        "category": "underground"
+      },
+      "stats": {
+        "communityRating": 8.7,
+        "numberOfVotes": 42
+      },
+      "productionCredits": {
+        "music": {
+          "beatProducer": "ByteBeats",
+          "soundEngineer": "TechSound",
+          "projectManager": "Cipher"
+        }
+      },
+      "streamingLinks": {
+        "soundcloud": "URL_TO_SOUNDCLOUD",
+        "youtube": "URL_TO_YOUTUBE"
+      },
+      "media": {
+        "coverArt": "https://az-10-bucket.storage.iran.liara.space/artists/Dorcci/Track%20Covers/Album/Lost%20Tape%3A%20Unplugged%20Disk/Lost%20Tape%20-%20Unplugged%20Disk%20-%20AZ10.jpeg",
+        "hasVideo": true,
+        "videoUrl": "URL_TO_VIDEO"
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "3:56"
+      }
+    },
+    {
+      "id": "vibe-emerging-20241025",
+      "basicInfo": {
+        "title": "Raw Energy",
+        "artist": "Vibe",
+        "trackType": "Single",
+        "releaseDate": "2024-10-25",
+        "label": "Independent",
+        "category": "underground"
+      },
+      "stats": {
+        "communityRating": 7.9,
+        "numberOfVotes": 18
+      },
+      "productionCredits": {
+        "music": {
+          "beatProducer": "RawBeats",
+          "soundEngineer": "Vibe",
+          "projectManager": "Independent"
+        }
+      },
+      "streamingLinks": {
+        "soundcloud": "URL_TO_SOUNDCLOUD"
+      },
+      "media": {
+        "coverArt": "https://az-10-bucket.storage.iran.liara.space/artists/Dorcci/Track%20Covers/H2CO3%20-%20az10.jpg",
+        "hasVideo": false
+      },
+      "metadata": {
+        "explicit": true,
+        "duration": "3:33"
+      }
+    }
+  ]
+}

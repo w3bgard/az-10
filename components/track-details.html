@@ -1,0 +1,292 @@
+<!-- Track Details Page Component -->
+<div class="track-details-page">
+    <div class="track-main-content">
+        <!-- Left Section - Interaction Panel -->
+        <div class="track-left-section">
+            <!-- Track Rating Card -->
+            <div class="card track-rating-card">
+                <div class="card-header">
+                    <h3 class="card-title">Rating</h3>
+                </div>
+                <div class="rating-display">
+                    <div class="rating-score">
+                        <span class="rating-value" id="track-rating-value">0.0</span>
+                        <span class="rating-max">/10</span>
+                    </div>
+                    <div class="rating-info">
+                        <span class="rating-votes" id="track-rating-votes">(0 votes)</span>
+                        <a href="#" class="rating-help" title="How is this calculated?">
+                            <i class="fas fa-question-circle"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Streaming Platforms Card -->
+            <div class="card streaming-platforms-card">
+                <div class="card-header">
+                    <h3 class="card-title">Listen On</h3>
+                    <div class="card-subtitle">Available Platforms</div>
+                </div>
+                <div class="streaming-links-grid" id="streaming-links-compact">
+                    <!-- Streaming links will be populated by JavaScript -->
+                </div>
+            </div>
+
+            <!-- Actions Card -->
+            <div class="card quick-actions-card">
+                <div class="actions-buttons">
+                    <button class="action-btn favorite-btn" id="favorite-btn">
+                        <i class="far fa-heart"></i>
+                        <span>Favorite</span>
+                    </button>
+                    <button class="action-btn share-btn" id="share-btn">
+                        <i class="fas fa-share-alt"></i>
+                        <span>Share</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Center - Media Showcase -->
+        <div class="track-cover-section">
+            <div class="track-header-info">
+                <h1 class="track-title" id="main-track-title">Track Title</h1>
+                <h2 class="track-artist" id="main-track-artist">Artist Name</h2>
+            </div>
+            <div class="track-cover-container">
+                <img id="track-cover" src="" alt="Track Cover" class="track-cover">
+            </div>
+
+        </div>
+
+        <!-- Right Section - Track Information -->
+        <div class="track-content-section">
+            <div class="card track-details-card">
+                <!-- Basic Information Group -->
+                <div class="info-group">
+                    <div class="meta-items">
+                        <div class="meta-item">
+                            <span class="meta-label">Track Name</span>
+                            <span class="meta-value" id="info-track-title">Track Title</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-label">Artist</span>
+                            <span class="meta-value" id="info-track-artist">Artist Name</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-label">Duration</span>
+                            <span class="meta-value" id="track-duration">0:00</span>
+                        </div>
+                        <div class="meta-item" id="track-type-item" style="display: none;">
+                            <span class="meta-label">Track Type</span>
+                            <span class="meta-value" id="track-type"></span>
+                        </div>
+                        <div class="meta-item" id="track-category-item" style="display: none;">
+                            <span class="meta-label">Category</span>
+                            <span class="meta-value" id="track-category"></span>
+                        </div>
+                        <div class="meta-item" id="track-release-item" style="display: none;">
+                            <span class="meta-label">Release Date</span>
+                            <span class="meta-value" id="track-release-date"></span>
+                        </div>
+                        <div class="meta-item" id="track-label-item" style="display: none;">
+                            <span class="meta-label">Record Label</span>
+                            <span class="meta-value" id="track-label"></span>
+                        </div>
+                        <div class="meta-item" id="track-album-item" style="display: none;">
+                            <span class="meta-label">Album</span>
+                            <span class="meta-value" id="track-album"></span>
+                        </div>
+                        <div class="meta-item" id="track-number-item" style="display: none;">
+                            <span class="meta-label">Track Number</span>
+                            <span class="meta-value" id="track-number"></span>
+                        </div>
+                        <div class="meta-item" id="track-explicit-item" style="display: none;">
+                            <span class="meta-label">Explicit Content</span>
+                            <span class="meta-value" id="track-explicit"></span>
+                        </div>
+                        <div class="meta-item" id="track-first-single-item" style="display: none;">
+                            <span class="meta-label">First Single</span>
+                            <span class="meta-value" id="track-first-single"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Media Information Group -->
+                <div class="info-group" id="media-info-group" style="display: none;">
+                    <div class="meta-items">
+                        <div class="meta-item" id="track-has-video-item" style="display: none;">
+                            <span class="meta-label">Video Available</span>
+                            <span class="meta-value" id="track-has-video"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Music Production Credits Group -->
+                <div class="info-group" id="music-production-group" style="display: none;">
+                    <div class="meta-items">
+                        <div class="meta-item" id="track-music-producer-item" style="display: none;">
+                            <span class="meta-label">Music Producer</span>
+                            <span class="meta-value" id="track-music-producer"></span>
+                        </div>
+                        <div class="meta-item" id="track-beat-producers-item" style="display: none;">
+                            <span class="meta-label">Beat Producers</span>
+                            <span class="meta-value" id="track-beat-producers"></span>
+                        </div>
+                        <div class="meta-item" id="track-beat-producer-item" style="display: none;">
+                            <span class="meta-label">Beat Producer</span>
+                            <span class="meta-value" id="track-beat-producer"></span>
+                        </div>
+                        <div class="meta-item" id="track-executive-producer-item" style="display: none;">
+                            <span class="meta-label">Executive Producer</span>
+                            <span class="meta-value" id="track-executive-producer"></span>
+                        </div>
+                        <div class="meta-item" id="track-sound-engineer-item" style="display: none;">
+                            <span class="meta-label">Sound Engineer</span>
+                            <span class="meta-value" id="track-sound-engineer"></span>
+                        </div>
+                        <div class="meta-item" id="track-production-coordinator-item" style="display: none;">
+                            <span class="meta-label">Production Coordinator</span>
+                            <span class="meta-value" id="track-production-coordinator"></span>
+                        </div>
+                        <div class="meta-item" id="track-production-supervisor-item" style="display: none;">
+                            <span class="meta-label">Production Supervisor</span>
+                            <span class="meta-value" id="track-production-supervisor"></span>
+                        </div>
+                        <div class="meta-item" id="track-assistant-coordinator-item" style="display: none;">
+                            <span class="meta-label">Assistant Coordinator</span>
+                            <span class="meta-value" id="track-assistant-coordinator"></span>
+                        </div>
+                        <div class="meta-item" id="track-project-manager-item" style="display: none;">
+                            <span class="meta-label">Project Manager</span>
+                            <span class="meta-value" id="track-project-manager"></span>
+                        </div>
+                        <div class="meta-item" id="track-art-direction-item" style="display: none;">
+                            <span class="meta-label">Art Direction</span>
+                            <span class="meta-value" id="track-art-direction"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Artwork Credits Group -->
+                <div class="info-group" id="artwork-credits-group" style="display: none;">
+                    <div class="meta-items">
+                        <div class="meta-item" id="track-album-art-designer-item" style="display: none;">
+                            <span class="meta-label">Album Art Designer</span>
+                            <span class="meta-value" id="track-album-art-designer"></span>
+                        </div>
+                        <div class="meta-item" id="track-album-layout-designer-item" style="display: none;">
+                            <span class="meta-label">Album Layout Designer</span>
+                            <span class="meta-value" id="track-album-layout-designer"></span>
+                        </div>
+                        <div class="meta-item" id="track-artwork-color-designer-item" style="display: none;">
+                            <span class="meta-label">Artwork Color Designer</span>
+                            <span class="meta-value" id="track-artwork-color-designer"></span>
+                        </div>
+                        <div class="meta-item" id="track-album-photography-item" style="display: none;">
+                            <span class="meta-label">Album Photography</span>
+                            <span class="meta-value" id="track-album-photography"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video Production Credits Group -->
+                <div class="info-group" id="video-production-group" style="display: none;">
+                    <div class="meta-items">
+                        <div class="meta-item" id="track-video-directors-item" style="display: none;">
+                            <span class="meta-label">Directors</span>
+                            <span class="meta-value" id="track-video-directors"></span>
+                        </div>
+                        <div class="meta-item" id="track-video-director-item" style="display: none;">
+                            <span class="meta-label">Director</span>
+                            <span class="meta-value" id="track-video-director"></span>
+                        </div>
+                        <div class="meta-item" id="track-video-dop-item" style="display: none;">
+                            <span class="meta-label">Director of Photography</span>
+                            <span class="meta-value" id="track-video-dop"></span>
+                        </div>
+                        <div class="meta-item" id="track-video-executive-producer-item" style="display: none;">
+                            <span class="meta-label">Executive Producer</span>
+                            <span class="meta-value" id="track-video-executive-producer"></span>
+                        </div>
+                        <div class="meta-item" id="track-video-executive-producers-item" style="display: none;">
+                            <span class="meta-label">Executive Producers</span>
+                            <span class="meta-value" id="track-video-executive-producers"></span>
+                        </div>
+                        <div class="meta-item" id="track-video-project-manager-item" style="display: none;">
+                            <span class="meta-label">Project Manager</span>
+                            <span class="meta-value" id="track-video-project-manager"></span>
+                        </div>
+                        <div class="meta-item" id="track-video-editor-item" style="display: none;">
+                            <span class="meta-label">Editor</span>
+                            <span class="meta-value" id="track-video-editor"></span>
+                        </div>
+                        <div class="meta-item" id="track-video-editors-item" style="display: none;">
+                            <span class="meta-label">Editors</span>
+                            <span class="meta-value" id="track-video-editors"></span>
+                        </div>
+                        <div class="meta-item" id="track-video-color-grading-item" style="display: none;">
+                            <span class="meta-label">Color Grading</span>
+                            <span class="meta-value" id="track-video-color-grading"></span>
+                        </div>
+                        <div class="meta-item" id="track-video-photography-item" style="display: none;">
+                            <span class="meta-label">Photography</span>
+                            <span class="meta-value" id="track-video-photography"></span>
+                        </div>
+                        <div class="meta-item" id="track-video-lighting-item" style="display: none;">
+                            <span class="meta-label">Lighting</span>
+                            <span class="meta-value" id="track-video-lighting"></span>
+                        </div>
+                        <div class="meta-item" id="track-video-production-manager-item" style="display: none;">
+                            <span class="meta-label">Production Manager</span>
+                            <span class="meta-value" id="track-video-production-manager"></span>
+                        </div>
+                        <div class="meta-item" id="track-video-production-coordinator-item" style="display: none;">
+                            <span class="meta-label">Production Coordinator</span>
+                            <span class="meta-value" id="track-video-production-coordinator"></span>
+                        </div>
+                        <div class="meta-item" id="track-video-assistant-coordinator-item" style="display: none;">
+                            <span class="meta-label">Assistant Coordinator</span>
+                            <span class="meta-value" id="track-video-assistant-coordinator"></span>
+                        </div>
+                        <div class="meta-item" id="track-video-art-designer-item" style="display: none;">
+                            <span class="meta-label">Art Designer</span>
+                            <span class="meta-value" id="track-video-art-designer"></span>
+                        </div>
+                        <div class="meta-item" id="track-video-vfx-item" style="display: none;">
+                            <span class="meta-label">Visual Effects</span>
+                            <span class="meta-value" id="track-video-vfx"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Visualizer Credits Group -->
+                <div class="info-group" id="visualizer-credits-group" style="display: none;">
+                    <div class="meta-items">
+                        <div class="meta-item" id="track-visualizer-directors-item" style="display: none;">
+                            <span class="meta-label">Visualizer Directors</span>
+                            <span class="meta-value" id="track-visualizer-directors"></span>
+                        </div>
+                        <div class="meta-item" id="track-visualizer-dop-item" style="display: none;">
+                            <span class="meta-label">Visualizer D.O.P</span>
+                            <span class="meta-value" id="track-visualizer-dop"></span>
+                        </div>
+                        <div class="meta-item" id="track-visualizer-color-grading-item" style="display: none;">
+                            <span class="meta-label">Visualizer Color Grading</span>
+                            <span class="meta-value" id="track-visualizer-color-grading"></span>
+                        </div>
+                        <div class="meta-item" id="track-visualizer-lighting-item" style="display: none;">
+                            <span class="meta-label">Visualizer Lighting</span>
+                            <span class="meta-value" id="track-visualizer-lighting"></span>
+                        </div>
+                        <div class="meta-item" id="track-visualizer-photography-item" style="display: none;">
+                            <span class="meta-label">Visualizer Photography</span>
+                            <span class="meta-value" id="track-visualizer-photography"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

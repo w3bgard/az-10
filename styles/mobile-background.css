@@ -1,0 +1,8 @@
+/* Mobile-only overrides: hide circular track cover images (we use fullscreen background instead) */
+.track-card .track-cover,
+.track-card .track-cover img,
+.track-card .card-image,
+.track-card .card-image img,
+.track-card .track-overlay {
+  display: none !important;
+}

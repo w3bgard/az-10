@@ -1,0 +1,784 @@
+/**
+ * Track Details Page Styles
+ * Version: 5.0.0 - Optimized
+ * Description: Consolidated and optimized styles with removed duplicates
+ */
+
+/* Base Page Layout */
+.track-details-page {
+    padding: 0;
+    margin: 2rem 0;
+    min-height: 100vh;
+}
+
+/* Touch optimization will be added to the main mobile media query below */
+
+.track-details-page .track-main-content {
+    min-width: 85vw;
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 1rem 0;
+    /* Use grid layout for connected sections */
+    display: grid;
+    grid-template-columns: 1fr minmax(300px, min(500px, 35vw)) 1fr;
+    gap: 0; /* Remove gap to connect sections */
+    align-items: start;
+    justify-content: center;
+    /* border-radius: var(--border-radius-xl); */
+    overflow: hidden; /* Ensure clean borders */
+    /* background: var(--glass-bg); */
+    /* border-top: 2px solid var(--glass-border); */
+}
+
+/* Layout Sections - Connected sections */
+.track-details-page .track-left-section {
+    display: flex;
+    flex-direction: column;
+    height: calc(450px + 6rem); /* Match center section height (cover + header + gaps) */
+    gap: 2rem;
+    position: sticky;
+    top: 2rem;
+    text-align: center;
+    justify-self: center;
+    padding: 1rem 0;
+    justify-content: flex-start;
+    overflow: hidden;
+    /* background: var(--glass-bg); */
+    /* border-right: 1px solid var(--glass-border-light); */
+    border-radius: 0;
+}
+
+.track-details-page .track-cover-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    width: 100%;
+    height: fit-content;
+    position: static;
+    justify-content: center;
+    justify-self: center;
+    min-height: calc(450px + 6rem); /* Ensure minimum height for alignment */
+    /* background: var(--glass-bg); */
+    border-radius: 0;
+    /* border-right: 1px solid var(--glass-border-light); */
+}
+
+.track-details-page .track-content-section {
+    display: flex;
+    flex-direction: column;
+    height: calc(450px + 6rem); /* Match center section height */
+    position: sticky;
+    top: 2rem;
+    justify-self: center;
+    overflow: hidden;
+    /* background: var(--glass-bg); */
+    border-radius: 0;
+}
+
+/* Make the track details card scrollable */
+.track-details-page .track-details-card {
+    height: 100%;
+    overflow-y: auto;
+    overflow-x: hidden;
+    scrollbar-width: thin;
+    scrollbar-color: var(--accent-color) var(--surface-secondary);
+    scroll-behavior: smooth;
+}
+
+/* Custom scrollbar for webkit browsers */
+.track-details-page .track-details-card::-webkit-scrollbar {
+    width: 8px;
+}
+
+.track-details-page .track-details-card::-webkit-scrollbar-track {
+    background: var(--surface-secondary);
+    border-radius: 4px;
+}
+
+.track-details-page .track-details-card::-webkit-scrollbar-thumb {
+    background: var(--accent-color);
+    border-radius: 4px;
+}
+
+.track-details-page .track-details-card::-webkit-scrollbar-thumb:hover {
+    background: var(--primary-color);
+}
+
+/* Left section card spacing and alignment */
+.track-details-page .track-left-section .card {
+    flex-shrink: 0;
+    margin-bottom: 1rem;
+}
+
+.track-details-page .track-left-section .card:last-child {
+    margin-bottom: 0;
+}
+
+/* Universal Card Styles */
+.track-details-page .card {
+    padding: 1rem;
+    transition: all 0.2s ease;
+}
+
+
+
+/* Track Header Info */
+.track-details-page .track-header-info {
+    text-align: center;
+    padding: 0 1rem;
+}
+
+.track-details-page .track-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--color-text);
+    margin: 0 0 0.3rem 0;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+}
+
+.track-details-page .track-artist {
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--color-text-muted);
+    margin: 0;
+    opacity: 0.9;
+}
+
+/* Track Cover */
+.track-details-page .track-cover-container {
+    position: relative;
+    width: min(450px, 30vw, 100%);
+    height: min(450px, 30vw, 100%);
+    max-width: 100%;
+    overflow: hidden;
+    aspect-ratio: 1 / 1;
+    border-radius: 50%;
+    border: 1px solid var(--glass-border-dark);
+    box-sizing: border-box;
+    box-shadow: var(--shadow-lg);
+    
+}
+
+.track-details-page .track-cover {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: inherit;
+    border: none;
+    display: block;
+
+}
+
+
+
+/* Information Groups */
+.track-details-page .info-group {
+    padding: .5rem;
+}
+
+.track-details-page .info-group:last-child {
+    margin-bottom: 0;
+}
+
+
+.track-details-page .meta-items {
+    display: flex;
+    flex-direction: column;
+    gap: 0.1rem;
+}
+
+/* Metadata Items */
+.track-details-page .meta-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.4rem 0.8rem;
+    transition: all 0.2s ease;
+    border-radius: var(--border-radius-xl);
+}
+
+.track-details-page .meta-item:hover {
+    background: var(--glass-border-light);
+    border-radius: var(--border-radius-xl);
+}
+
+.track-details-page .meta-label {
+    font-weight: 500;
+    color: var(--color-text-muted);
+    font-size: 0.75rem;
+    opacity: 0.9;
+    flex: 0 0 auto;
+    max-width: 45%;
+}
+
+.track-details-page .meta-value {
+    font-weight: 600;
+    color: var(--color-text);
+    text-align: right;
+    font-size: 0.75rem;
+    flex: 1;
+    margin-left: 1rem;
+    word-break: break-word;
+
+}
+
+/* Rating System */
+.track-details-page .rating-display {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.track-details-page .rating-score {
+    display: flex;
+    align-items: baseline;
+    gap: 0.2rem;
+    justify-content: center;
+}
+
+.track-details-page .rating-value {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--accent-color);
+}
+
+.track-details-page .rating-max {
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: var(--color-text-muted);
+    opacity: 0.8;
+}
+
+.track-details-page .rating-info {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    justify-content: center;
+}
+
+.track-details-page .rating-votes {
+    color: var(--color-text-muted);
+    font-size: 0.8rem;
+    font-weight: 500;
+    opacity: 0.8;
+}
+
+.track-details-page .rating-help {
+    color: var(--color-text-muted);
+    text-decoration: none;
+    opacity: 0.6;
+    transition: opacity 0.2s ease;
+}
+
+.track-details-page .rating-help:hover {
+    opacity: 1;
+    color: var(--accent-color);
+}
+
+.track-details-page .rating-help i {
+    font-size: 0.8rem;
+}
+
+/* Streaming Links */
+.track-details-page .streaming-links-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-top: 0.3rem;
+    justify-content: center;
+}
+
+.track-details-page .streaming-links-grid .streaming-link {
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+    padding: 0.4rem 0.6rem;
+    background: var(--bg-color);
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    text-decoration: none;
+    color: var(--color-text-muted);
+    transition: all 0.2s ease;
+    font-weight: 500;
+    font-size: 0.65rem;
+    white-space: nowrap;
+}
+
+.track-details-page .streaming-links-grid .streaming-link:hover {
+    border-color: var(--accent-color);
+    color: var(--color-text);
+    background: var(--card-bg);
+}
+
+.track-details-page .streaming-links-grid .streaming-link i {
+    font-size: 0.9rem;
+    color: var(--platform-color);
+}
+
+/* Action Buttons */
+.track-details-page .actions-buttons {
+    display: flex;
+    gap: 0.4rem;
+    justify-content: center;
+}
+
+.track-details-page .action-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+    padding: 0.5rem 0.7rem;
+    background: var(--bg-color);
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    color: var(--color-text-muted);
+    font-weight: 500;
+    font-size: 0.7rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-decoration: none;
+    flex: 1;
+    white-space: nowrap;
+}
+
+.track-details-page .action-btn:hover {
+    background: var(--accent-color);
+    color: white;
+    border-color: var(--accent-color);
+}
+
+.track-details-page .action-btn i {
+    font-size: 0.8rem;
+}
+
+/* No Streaming Links Message */
+.track-details-page .no-streaming-links {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.8rem;
+    padding: 2rem 1rem;
+    color: var(--color-text-muted);
+    text-align: center;
+    opacity: 0.8;
+}
+
+.track-details-page .no-streaming-links i {
+    font-size: 2rem;
+    opacity: 0.6;
+}
+
+.track-details-page .no-streaming-links span {
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+/* Error State */
+.track-details-page .error-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 60vh;
+    text-align: center;
+    padding: 2rem;
+}
+
+.track-details-page .error-icon {
+    font-size: 3rem;
+    color: #e74c3c;
+    margin-bottom: 1rem;
+}
+
+.track-details-page .error-state h2 {
+    font-size: 1.6rem;
+    margin-bottom: 1rem;
+    color: var(--text-color);
+}
+
+.track-details-page .error-state p {
+    color: var(--text-color-muted);
+    margin-bottom: 2rem;
+    font-size: 1rem;
+}
+
+.track-details-page .back-btn {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.8rem 1.5rem;
+    background: var(--accent-color);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+.track-details-page .back-btn:hover {
+    background: var(--accent-color-hover);
+    transform: translateY(-2px);
+}
+
+
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+    .track-details-page .track-main-content {
+        min-width: 90vw;
+        grid-template-columns: 1fr minmax(280px, min(450px, 32vw)) 1fr;
+        gap: 0; /* Keep connected on larger tablets */
+        padding: 1rem 0.5rem;
+    }
+
+    .track-details-page .track-cover-container {
+        width: min(400px, 28vw, 100%);
+        height: min(400px, 28vw, 100%);
+        border: 1px solid var(--glass-border-dark);
+    }
+
+    .track-details-page .track-title {
+        font-size: 1.5rem;
+    }
+
+    .track-details-page .track-artist {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 1024px) {
+    .track-details-page .track-main-content {
+        min-width: 95vw;
+        display: grid;
+        grid-template-columns: 1fr minmax(250px, min(400px, 40vw)) 1fr;
+        gap: 0; /* Keep connected on tablets */
+    }
+
+    .track-details-page .track-left-section {
+        height: calc(400px + 6rem); /* Adjust for smaller cover */
+    }
+
+    .track-details-page .track-cover-container {
+        width: min(350px, 35vw, 100%);
+        height: min(350px, 35vw, 100%);
+        border: 1px solid var(--glass-border-dark);
+    }
+
+    .track-details-page .track-cover-section {
+        width: 100%;
+        min-height: calc(400px + 6rem);
+    }
+    
+    .track-details-page .track-content-section {
+        height: calc(400px + 6rem); /* Match left section */
+    }
+
+    .track-details-page .track-details-card {
+        max-height: calc(400px + 4rem);
+    }
+
+    .track-details-page .track-title {
+        font-size: 1.4rem;
+    }
+
+    .track-details-page .track-artist {
+        font-size: 0.95rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .track-details-page {
+        padding: 0;
+        margin: 0;
+        /* Touch optimization for mobile */
+        user-select: none;
+        -webkit-tap-highlight-color: rgba(0, 0, 0, 0.1);
+    }
+    
+    /* Improve scroll performance */
+    .track-details-page * {
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .track-details-page .track-main-content {
+        width: 100vw;
+        min-width: 100vw;
+        max-width: 100vw;
+        display: flex;
+        flex-direction: column;
+        gap: 0; /* No gaps for full width design */
+        padding: 0;
+        margin: 0;
+        background: transparent; /* Remove all backgrounds */
+        border: none;
+        border-radius: 0;
+        box-shadow: none;
+    }
+
+    /* Mobile layout: all sections take full width */
+    .track-details-page .track-left-section,
+    .track-details-page .track-content-section,
+    .track-details-page .track-cover-section {
+        width: 100%;
+        min-width: 100%;
+        max-width: 100%;
+        order: unset;
+        position: static;
+        height: auto;
+        border: none;
+        border-right: none;
+        border-radius: 0;
+        padding: 1rem;
+        margin: 0;
+        background: transparent; /* Remove all backgrounds */
+        box-shadow: none;
+    }
+
+    /* Cover section styling */
+    .track-details-page .track-cover-section {
+        padding: 2rem 1rem;
+        text-align: center;
+    }
+
+    .track-details-page .track-cover-container {
+        width: min(280px, 70vw);
+        height: min(280px, 70vw);
+        margin: 0 auto;
+        border: none; /* Remove border */
+        box-shadow: var(--shadow-lg);
+    }
+
+    /* Cards take full width with no backgrounds */
+    .track-details-page .card {
+        width: 100%;
+        margin: 0 0 1rem 0;
+        padding: 1rem;
+        background: transparent; /* Remove card backgrounds */
+        border: none;
+        border-radius: 0;
+        box-shadow: none;
+    }
+
+    /* Track details card optimizations */
+    .track-details-page .track-details-card {
+        max-height: none;
+        height: auto;
+        overflow-y: visible;
+        background: transparent;
+        border: none;
+        padding: 0;
+    }
+
+    /* Full width buttons and links */
+    .track-details-page .streaming-links-grid {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+        width: 100%;
+    }
+
+    .track-details-page .streaming-links-grid .streaming-link {
+        width: 100%;
+        justify-content: center;
+        padding: 0.8rem;
+        font-size: 0.8rem;
+        border-radius: var(--border-radius-sm);
+        background: var(--glass-bg);
+        border: 1px solid var(--glass-border-light);
+    }
+
+    .track-details-page .actions-buttons {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+        width: 100%;
+    }
+
+    .track-details-page .action-btn {
+        width: 100%;
+        justify-content: center;
+        padding: 0.8rem;
+        font-size: 0.8rem;
+        border-radius: var(--border-radius-sm);
+    }
+
+    /* Typography adjustments */
+    .track-details-page .track-title {
+        font-size: 1.4rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .track-details-page .track-artist {
+        font-size: 1rem;
+        margin-bottom: 1.5rem;
+    }
+
+    /* Meta items take full width */
+    .track-details-page .meta-item {
+        width: 100%;
+        padding: 0.8rem;
+        margin: 0.2rem 0;
+        background: var(--glass-bg);
+        border: 1px solid var(--glass-border-light);
+        border-radius: var(--border-radius-sm);
+    }
+}
+
+@media (max-width: 480px) {
+    .track-details-page {
+        padding: 0;
+        margin: 0;
+    }
+
+    .track-details-page .track-main-content {
+        width: 100vw;
+        min-width: 100vw;
+        max-width: 100vw;
+        display: flex;
+        flex-direction: column;
+        padding: 0;
+        margin: 0;
+        gap: 0;
+        background: transparent;
+        border: none;
+        border-radius: 0;
+        box-shadow: none;
+    }
+
+    /* All sections full width, no backgrounds */
+    .track-details-page .track-left-section,
+    .track-details-page .track-content-section,
+    .track-details-page .track-cover-section {
+        width: 100%;
+        min-width: 100%;
+        max-width: 100%;
+        position: static;
+        height: auto;
+        border: none;
+        border-right: none;
+        border-radius: 0;
+        padding: 1rem;
+        margin: 0;
+        background: transparent;
+        box-shadow: none;
+    }
+
+    /* Cover section */
+    .track-details-page .track-cover-section {
+        padding: 1.5rem 1rem;
+        text-align: center;
+    }
+
+    .track-details-page .track-cover-container {
+        width: min(250px, 65vw);
+        height: min(250px, 65vw);
+        margin: 0 auto;
+        border: none;
+        box-shadow: var(--shadow-lg);
+    }
+
+    /* Typography for small screens */
+    .track-details-page .track-title {
+        font-size: 1.2rem;
+        margin-bottom: 0.3rem;
+    }
+
+    .track-details-page .track-artist {
+        font-size: 0.9rem;
+        margin-bottom: 1rem;
+    }
+
+    .track-details-page .track-header-info {
+        margin-bottom: 1rem;
+    }
+
+    /* Cards and content */
+    .track-details-page .card {
+        width: 100%;
+        padding: 0.8rem;
+        margin: 0 0 0.8rem 0;
+        background: transparent;
+        border: none;
+        border-radius: 0;
+        box-shadow: none;
+    }
+
+    .track-details-page .track-details-card {
+        background: transparent;
+        border: none;
+        padding: 0;
+        overflow-y: visible;
+        height: auto;
+    }
+
+    /* Full width streaming links */
+    .track-details-page .streaming-links-grid {
+        display: flex;
+        flex-direction: column;
+        gap: 0.4rem;
+        width: 100%;
+    }
+
+    .track-details-page .streaming-links-grid .streaming-link {
+        width: 100%;
+        justify-content: center;
+        padding: 0.7rem;
+        font-size: 0.75rem;
+        border-radius: var(--border-radius-sm);
+        background: var(--glass-bg);
+        border: 1px solid var(--glass-border-light);
+    }
+
+    /* Full width action buttons */
+    .track-details-page .actions-buttons {
+        display: flex;
+        flex-direction: column;
+        gap: 0.4rem;
+        width: 100%;
+    }
+
+    .track-details-page .action-btn {
+        width: 100%;
+        justify-content: center;
+        padding: 0.7rem;
+        font-size: 0.75rem;
+        border-radius: var(--border-radius-sm);
+    }
+
+    /* Meta items optimized for mobile */
+    .track-details-page .meta-item {
+        width: 100%;
+        padding: 0.7rem;
+        margin: 0.15rem 0;
+        background: var(--glass-bg);
+        border: 1px solid var(--glass-border-light);
+        border-radius: var(--border-radius-sm);
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.3rem;
+    }
+
+    .track-details-page .meta-label,
+    .track-details-page .meta-value {
+        text-align: left;
+        max-width: 100%;
+        margin-left: 0;
+        font-size: 0.75rem;
+        width: 100%;
+    }
+
+    .track-details-page .meta-value {
+        font-weight: 700;
+        color: var(--color-text);
+    }
+
+    .track-details-page .meta-label {
+        color: var(--color-text-muted);
+        font-weight: 500;
+    }
+}

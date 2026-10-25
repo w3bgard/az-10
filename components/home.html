@@ -1,0 +1,54 @@
+<!-- Home Page Component -->
+<div class="home-page">
+    <header class="home-intro" role="banner">
+        <div class="home-intro-inner">
+            <p class="home-intro-eyebrow">Community · Reviews · /10</p>
+            <h1 class="home-intro-brand" id="main-brand-title">
+                <span class="home-intro-brand-word">AZ</span><span class="home-intro-brand-accent">10</span>
+            </h1>
+            <p class="home-intro-tagline">Where Persian HipHop gets rated</p>
+            <p class="home-intro-sub">Discover tracks, watch culture, trust the crowd score.</p>
+            <div class="home-intro-actions">
+                <a href="#discover" class="home-intro-btn home-intro-btn--primary">Explore tracks</a>
+                <a href="#home-drops" class="home-intro-btn home-intro-btn--ghost">Latest drops</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="home-main">
+        <section id="home-drops" class="home-panel home-panel--drops" aria-labelledby="home-drops-title">
+            <div class="home-panel-head">
+                <div class="home-panel-head-text">
+                    <p class="home-panel-eyebrow"><span class="home-panel-index">01</span> Drops</p>
+                    <h2 id="home-drops-title" class="home-panel-title">Latest tracks</h2>
+                    <p class="home-panel-desc">Community scores on every release</p>
+                </div>
+                <a href="#discover" class="home-panel-link">View all <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+            </div>
+
+            <div class="home-drops-layout">
+                <div id="persian-hiphop-featured" class="home-spotlight" aria-live="polite"></div>
+                <aside class="home-queue" aria-label="More recent tracks">
+                    <p class="home-queue-label">Up next</p>
+                    <div id="persian-hiphop-list" class="home-queue-list" role="list"></div>
+                </aside>
+            </div>
+        </section>
+
+        <section id="home-watch" class="home-panel home-panel--watch" aria-labelledby="home-watch-title">
+            <div class="home-panel-head">
+                <div class="home-panel-head-text">
+                    <p class="home-panel-eyebrow"><span class="home-panel-index">02</span> Watch</p>
+                    <h2 id="home-watch-title" class="home-panel-title">Videos &amp; culture</h2>
+                    <p class="home-panel-desc">Music videos, interviews, behind the scenes</p>
+                </div>
+                <a href="#discover" class="home-panel-link">View all <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+            </div>
+
+            <div class="home-watch-layout">
+                <div id="youtube-content-featured" class="home-cinema" aria-live="polite"></div>
+                <div id="youtube-content-list" class="home-watch-list" role="list"></div>
+            </div>
+        </section>
+    </main>
+</div>

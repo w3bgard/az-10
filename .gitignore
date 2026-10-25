@@ -1,1 +1,23 @@
- 
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# Environment & logs
+.env
+.env.*
+*.log
+
+# Node (scripts use built-in fetch; no package.json yet)
+node_modules/
+npm-debug.log*
+
+# Dorcci catalog pipeline outputs (regenerate via scripts/)
+data/dorcci-scrape.json
+data/dorcci-cover-manifest.json
