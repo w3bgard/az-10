@@ -1,6 +1,42 @@
 {
   "tracks": [
     {
+      "id": "zemestoon-dorcci-20261113",
+      "basicInfo": {
+        "title": "ZEMESTOON",
+        "artist": "Dorcci",
+        "trackType": "Single",
+        "releaseDate": "2026-11-13",
+        "label": "Love6boyz Recordings",
+        "category": "persian-hiphop"
+      },
+      "stats": {
+        "communityRating": 0,
+        "numberOfVotes": 0
+      },
+      "productionCredits": {
+        "music": {
+          "executiveProducer": "Arda",
+          "musicProducer": "AndreOnBeat",
+          "soundEngineer": "Ashkan Kagan, Mansouri"
+        }
+      },
+      "streamingLinks": {
+        "soundcloud": "https://soundcloud.com/dorcci/zemestoon",
+        "spotify": "https://bit.ly/3HPs5ck",
+        "appleMusic": "https://apple.co/47HAitC",
+        "tidal": "https://bit.ly/3C2T156"
+      },
+      "media": {
+        "coverArt": "./assets/images/Artists/Dorcci/Single/ZEMESTOON.jpg",
+        "hasVideo": false
+      },
+      "metadata": {
+        "explicit": false,
+        "duration": "3:40"
+      }
+    },
+    {
       "id": "wind-dorcci-20260923",
       "basicInfo": {
         "title": "WIND",
